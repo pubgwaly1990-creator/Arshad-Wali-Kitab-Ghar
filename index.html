@@ -634,16 +634,27 @@
         }
 
         function saveState(syncToCloud = true) {
+            let localSaved = false;
             try {
                 localStorage.setItem(STORAGE_KEYS.BOOKS, JSON.stringify(state.books));
                 localStorage.setItem(STORAGE_KEYS.CART, JSON.stringify(state.cart));
                 localStorage.setItem(STORAGE_KEYS.ORDERS, JSON.stringify(state.orders));
                 localStorage.setItem(STORAGE_KEYS.BANNERS, JSON.stringify(state.heroSlides));
+                localSaved = true;
             } catch (err) {
-                showToast("Storage limit reached. Try using smaller images.", "error");
+                console.warn("localStorage save warning:", err);
+                showToast("Browser storage full for large images — syncing directly to Cloud...", "error");
             }
-            if (syncToCloud && typeof window.pushStoreStateToCloud === "function") {
-                window.pushStoreStateToCloud();
+
+            if (syncToCloud) {
+                if (typeof window.pushStoreStateToCloud === "function") {
+                    window.pushStoreStateToCloud();
+                } else {
+                    window.__pendingCloudPush = true;
+                    if (!localSaved) {
+                        showToast("Cloud sync starting, please wait a moment...", "error");
+                    }
+                }
             }
         }
 
@@ -652,17 +663,17 @@
             let updated = false;
             if (Array.isArray(remoteData.books) && remoteData.books.length > 0) {
                 state.books = remoteData.books;
-                localStorage.setItem(STORAGE_KEYS.BOOKS, JSON.stringify(state.books));
+                try { localStorage.setItem(STORAGE_KEYS.BOOKS, JSON.stringify(state.books)); } catch (_) {}
                 updated = true;
             }
             if (Array.isArray(remoteData.heroSlides) && remoteData.heroSlides.length > 0) {
                 state.heroSlides = remoteData.heroSlides;
-                localStorage.setItem(STORAGE_KEYS.BANNERS, JSON.stringify(state.heroSlides));
+                try { localStorage.setItem(STORAGE_KEYS.BANNERS, JSON.stringify(state.heroSlides)); } catch (_) {}
                 updated = true;
             }
             if (Array.isArray(remoteData.orders)) {
                 state.orders = remoteData.orders;
-                localStorage.setItem(STORAGE_KEYS.ORDERS, JSON.stringify(state.orders));
+                try { localStorage.setItem(STORAGE_KEYS.ORDERS, JSON.stringify(state.orders)); } catch (_) {}
                 updated = true;
             }
             if (updated) {
@@ -1267,7 +1278,7 @@
             const files = Array.from(e.target.files || []);
             for (const file of files) {
                 try {
-                    const compressed = await compressImageFile(file, 750, 0.7);
+                    const compressed = await compressImageFile(file, 640, 0.62);
                     state.pendingBookImages.push(compressed);
                 } catch (_) {
                     showToast("Could not load an image", "error");
@@ -1397,7 +1408,7 @@
             const file = e.target.files?.[0];
             if (!file) return;
             try {
-                state.pendingBannerImage = await compressImageFile(file, 1000, 0.72);
+                state.pendingBannerImage = await compressImageFile(file, 850, 0.65);
                 const preview = document.getElementById("bannerImagePreview");
                 if (preview) {
                     preview.innerHTML = `<img src="${state.pendingBannerImage}" alt="Banner preview" class="h-24 rounded-lg object-cover border border-stone-300">`;
@@ -1537,6 +1548,10 @@
         import { initializeApp } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-app.js";
         import { getAnalytics } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-analytics.js";
         import {
+            getAuth,
+            signInAnonymously
+        } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-auth.js";
+        import {
             getFirestore,
             doc,
             setDoc,
@@ -1560,48 +1575,71 @@
             statusBadge.innerHTML = `<i class="fa-solid ${ok ? "fa-cloud-check" : "fa-cloud-slash"} mr-1"></i>${text}`;
         }
 
-        try {
-            const app = initializeApp(firebaseConfig);
-            const analytics = typeof window !== "undefined" ? getAnalytics(app) : null;
-            const db = getFirestore(app);
-            const storeDocRef = doc(db, "storefront", "arshadWaliKitabGhar");
-
-            window.firebaseApp = app;
-            window.firebaseAnalytics = analytics;
-
-            window.pushStoreStateToCloud = async function () {
-                try {
-                    suppressNextRemoteSync = true;
-                    await setDoc(storeDocRef, {
-                        books: state.books,
-                        heroSlides: state.heroSlides,
-                        orders: state.orders,
-                        updatedAt: Date.now()
-                    }, { merge: true });
-                    setSyncBadge("Synced to Cloud", true);
-                } catch (err) {
-                    setSyncBadge("Local Only", false);
-                } finally {
-                    setTimeout(() => {
-                        suppressNextRemoteSync = false;
-                    }, 500);
-                }
-            };
-
-            onSnapshot(storeDocRef, (snap) => {
-                if (snap.exists() && typeof window.applyRemoteStoreData === "function") {
-                    window.applyRemoteStoreData(snap.data());
-                    setSyncBadge("Live Cloud Active", true);
-                } else {
-                    setSyncBadge("Cloud Ready", true);
-                }
-            }, () => {
-                setSyncBadge("Local Mode", false);
-            });
-        } catch (error) {
-            console.error("Firebase initialization error:", error);
-            setSyncBadge("Local Mode", false);
+        function sanitizeForFirestore(obj) {
+            return JSON.parse(JSON.stringify(obj));
         }
+
+        (async function initFirebaseStoreSync() {
+            try {
+                const app = initializeApp(firebaseConfig);
+                const analytics = typeof window !== "undefined" ? getAnalytics(app) : null;
+                const auth = getAuth(app);
+                const db = getFirestore(app);
+                const storeDocRef = doc(db, "storefront", "arshadWaliKitabGhar");
+
+                window.firebaseApp = app;
+                window.firebaseAnalytics = analytics;
+
+                try {
+                    await signInAnonymously(auth);
+                } catch (authErr) {
+                    console.warn("Anonymous auth note:", authErr?.message || authErr);
+                }
+
+                window.pushStoreStateToCloud = async function () {
+                    try {
+                        suppressNextRemoteSync = true;
+                        const payload = sanitizeForFirestore({
+                            books: state.books,
+                            heroSlides: state.heroSlides,
+                            orders: state.orders,
+                            updatedAt: Date.now()
+                        });
+                        await setDoc(storeDocRef, payload, { merge: true });
+                        setSyncBadge("Synced to Cloud", true);
+                        showToast("Saved & synced to Cloud!");
+                    } catch (err) {
+                        console.error("Firestore save failed:", err);
+                        setSyncBadge("Sync Error", false);
+                        showToast("Cloud save error: " + (err?.code || "check Firestore rules & image size"), "error");
+                    } finally {
+                        setTimeout(() => {
+                            suppressNextRemoteSync = false;
+                        }, 600);
+                    }
+                };
+
+                onSnapshot(storeDocRef, (snap) => {
+                    if (snap.exists() && typeof window.applyRemoteStoreData === "function") {
+                        window.applyRemoteStoreData(snap.data());
+                        setSyncBadge("Live Cloud Active", true);
+                    } else {
+                        setSyncBadge("Cloud Ready", true);
+                    }
+                }, (err) => {
+                    console.error("Firestore snapshot error:", err);
+                    setSyncBadge("Local Mode", false);
+                });
+
+                if (window.__pendingCloudPush) {
+                    window.__pendingCloudPush = false;
+                    await window.pushStoreStateToCloud();
+                }
+            } catch (error) {
+                console.error("Firebase initialization error:", error);
+                setSyncBadge("Local Mode", false);
+            }
+        })();
     </script>
 </body>
 </html>
