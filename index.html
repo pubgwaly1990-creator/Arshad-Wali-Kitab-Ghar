@@ -1,0 +1,3531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ارشد والی کتاب گھر | Arshad Wali Kitab Ghar — Daraz Official Store</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Plus Jakarta Sans, Inter, and Noto Nastaliq Urdu -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Nastaliq+Urdu:wght@400;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Plus Jakarta Sans', 'sans-serif'],
+                        urdu: ['Noto Nastaliq Urdu', 'serif'],
+                    },
+                    colors: {
+                        daraz: {
+                            50: '#fff5f0',
+                            100: '#ffe1d2',
+                            500: '#f85606',
+                            600: '#e04800',
+                            700: '#c23d00',
+                            900: '#2e1508',
+                        }
+                    }
+                }
+            }
+        };
+    </script>
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f5f5f5;
+            color: #1e293b;
+            overflow-x: hidden;
+            position: relative;
+        }
+        .font-urdu {
+            font-family: 'Noto Nastaliq Urdu', serif;
+            line-height: 2.1;
+        }
+        /* Subtle Daraz geometric watermark */
+        .islamic-pattern {
+            background-image: radial-gradient(rgba(255, 255, 255, 0.12) 1px, transparent 1px),
+                              radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+            background-size: 28px 28px;
+            background-position: 0 0, 14px 14px;
+        }
+        .book-spine-shadow {
+            box-shadow: 0 18px 34px -10px rgba(46, 21, 8, 0.35), inset 4px 0 10px rgba(255, 255, 255, 0.14);
+        }
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #f85606;
+        }
+        /* Smooth Category Tab & Card Reveal Animation */
+        @keyframes tabPanelReveal {
+            0% {
+                opacity: 0;
+                transform: translateY(10px) scale(0.99);
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+        .tab-panel-animate {
+            animation: tabPanelReveal 0.32s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+        }
+        /* Interactive Click Ripple Effect */
+        @keyframes clickRippleExpand {
+            0% {
+                width: 10px;
+                height: 10px;
+                opacity: 0.75;
+                transform: translate(-50%, -50%) scale(0.2);
+            }
+            70% {
+                opacity: 0.35;
+            }
+            100% {
+                width: 110px;
+                height: 110px;
+                opacity: 0;
+                transform: translate(-50%, -50%) scale(1);
+            }
+        }
+        .click-ripple-effect {
+            position: fixed;
+            border-radius: 9999px;
+            pointer-events: none;
+            z-index: 9999;
+            border: 2px solid rgba(248, 86, 6, 0.7);
+            background: radial-gradient(circle, rgba(248, 86, 6, 0.24) 0%, rgba(251, 191, 36, 0.12) 55%, rgba(248, 86, 6, 0) 100%);
+            animation: clickRippleExpand 0.55s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-orange-200 selection:text-orange-950">
+
+    <!-- 1. DARAZ TOP UTILITY BAR -->
+    <div class="bg-[#d94802] text-white text-xs py-1.5 px-4">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-1 text-center sm:text-left">
+            <div class="flex items-center gap-2 font-medium">
+                <span class="px-2 py-0.5 rounded bg-white text-[#f85606] font-extrabold text-[10px] uppercase tracking-wider">Daraz Flagship Store</span>
+                <span><strong class="font-urdu">ارشد والی کتاب گھر</strong> • <strong class="text-amber-200">Rs. 3,000+</strong> پر فری ڈیلیوری</span>
+            </div>
+            <div class="flex items-center gap-4 text-[11px] font-medium">
+                <a href="https://wa.me/923335748364?text=Assalam-o-Alaikum%20Arshad%20Wali%20Kitab%20Ghar!%20Mujhe%20books%20aur%20items%20ke%20baray%20mein%20maloomat%20chahiye." target="_blank" class="hover:text-amber-200 transition flex items-center gap-1.5">
+                    <i class="fa-brands fa-whatsapp text-white text-sm"></i>
+                    <span>WhatsApp Helpline: <strong>+92 333 5748364</strong></span>
+                </a>
+                <span class="hidden md:inline opacity-50">|</span>
+                <span class="hidden md:inline">Arshad Wali Kitab Ghar & Nationwide COD</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2. DARAZ SIGNATURE ORANGE STICKY HEADER -->
+    <header class="sticky top-0 z-40 bg-[#f85606] text-white shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3">
+            <div class="flex items-center justify-between gap-3 md:gap-6">
+                <!-- Arshad Wali Kitab Ghar Brand Logo -->
+                <a href="#top" onclick="resetFilters()" class="flex items-center gap-3 shrink-0 group">
+                    <div class="w-12 h-12 sm:w-13 sm:h-13 rounded-xl bg-white p-1 flex items-center justify-center shadow-md group-hover:scale-105 transition overflow-hidden">
+                        <svg class="w-full h-full" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="10" y="10" width="100" height="100" rx="18" fill="#fff5f0" stroke="#f85606" stroke-width="3"/>
+                            <path d="M60 22 C44 34, 38 48, 42 64 C47 80, 73 80, 78 64 C82 48, 76 34, 60 22 Z" fill="#f85606" opacity="0.14"/>
+                            <path d="M60 26 L63.5 34.5 L72.5 35.2 L65.6 41.2 L67.8 50 L60 45.2 L52.2 50 L54.4 41.2 L47.5 35.2 L56.5 34.5 Z" fill="#f85606"/>
+                            <text x="60" y="74" text-anchor="middle" fill="#d94802" font-family="sans-serif" font-size="18" font-weight="900">ارشد</text>
+                            <text x="60" y="94" text-anchor="middle" fill="#2e1508" font-family="sans-serif" font-size="10" font-weight="800" letter-spacing="0.3">KITAB GHAR</text>
+                        </svg>
+                    </div>
+                    <div>
+                        <div class="flex items-center gap-2">
+                            <span class="font-urdu font-bold text-base sm:text-xl text-white leading-normal">ارشد والی کتاب گھر</span>
+                            <span class="hidden lg:inline-flex items-center gap-1 px-2 py-0.5 rounded bg-amber-300 text-slate-900 text-[10px] font-extrabold uppercase">
+                                <i class="fa-solid fa-circle-check"></i> Official Store
+                            </span>
+                        </div>
+                        <p class="text-[11px] sm:text-xs text-orange-100 font-medium tracking-wide">Arshad Wali Kitab Ghar • +92 333 5748364</p>
+                    </div>
+                </a>
+
+                <!-- Daraz Style Search Bar (Desktop) -->
+                <div class="hidden md:flex flex-1 max-w-2xl relative">
+                    <div class="relative w-full flex">
+                        <input
+                            type="text"
+                            id="desktopSearchInput"
+                            oninput="handleSearch(this.value)"
+                            placeholder="Search in ارشد والی کتاب گھر (القاموس الوحید، قرآن پاک، جائے نماز، عطر، تسبیح)..."
+                            class="w-full pl-4 pr-24 py-2.5 rounded-l-lg bg-white text-slate-900 placeholder-slate-400 focus:outline-none text-sm shadow-inner"
+                        >
+                        <button id="clearSearchDesktop" onclick="clearSearch()" class="hidden absolute right-14 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-700 p-1">
+                            <i class="fa-solid fa-xmark"></i>
+                        </button>
+                        <button type="button" onclick="handleSearch(document.getElementById('desktopSearchInput').value)" aria-label="Search" class="px-5 bg-[#ffe1d2] hover:bg-amber-200 text-[#f85606] font-bold rounded-r-lg flex items-center justify-center transition">
+                            <i class="fa-solid fa-magnifying-glass text-base"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Right Action Buttons -->
+                <div class="flex items-center gap-2 sm:gap-3">
+                    <!-- Category Quick Dropdown (Desktop) -->
+                    <div class="relative hidden xl:block">
+                        <select id="headerCategorySelect" onchange="selectCategory(this.value)" aria-label="Select Store Category" class="appearance-none bg-white/15 hover:bg-white/25 border border-white/30 text-white text-sm font-medium rounded-lg pl-3.5 pr-8 py-2.5 cursor-pointer outline-none transition">
+                            <option value="All Books" class="text-slate-900">All Items (تمام اشیاء)</option>
+                            <option value="Islamic Books" class="text-slate-900">Islamic Books (القاموس الوحید و کتب)</option>
+                            <option value="Quran-e-Pak" class="text-slate-900">Quran-e-Pak (قرآن پاک)</option>
+                            <option value="Fancy Quran-e-Pak" class="text-slate-900">Fancy Quran-e-Pak (فینسی قرآن پاک)</option>
+                            <option value="Jaynamaz" class="text-slate-900">Jaynamaz (جائے نماز)</option>
+                            <option value="Attar & Fragrance" class="text-slate-900">Attar & Fragrance (عطر)</option>
+                            <option value="Tasbeeh Counter" class="text-slate-900">Tasbeeh Counter (تسبیح کاؤنٹر)</option>
+                        </select>
+                        <i class="fa-solid fa-chevron-down text-xs text-white absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none"></i>
+                    </div>
+
+                    <!-- Admin Panel Toggle -->
+                    <button onclick="openAdminModal()" title="ارشد والی کتاب گھر Seller Center" class="p-2.5 sm:px-3.5 sm:py-2.5 rounded-lg bg-white/15 hover:bg-white/25 text-white border border-white/25 transition flex items-center gap-2 text-sm font-semibold">
+                        <i class="fa-solid fa-sliders"></i>
+                        <span class="hidden sm:inline">Seller Center</span>
+                    </button>
+
+                    <!-- Daraz Shopping Cart Trigger -->
+                    <button onclick="toggleCartDrawer(true)" class="relative p-2.5 sm:px-4 sm:py-2.5 rounded-lg bg-white hover:bg-orange-50 text-[#f85606] shadow transition flex items-center gap-2 text-sm font-extrabold">
+                        <i class="fa-solid fa-cart-shopping text-base"></i>
+                        <span class="hidden sm:inline">Cart</span>
+                        <span id="cartBadge" class="inline-flex items-center justify-center min-w-[22px] h-[22px] px-1.5 text-xs font-extrabold rounded-full bg-[#f85606] text-white">0</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Live Search Bar -->
+            <div class="mt-2.5 md:hidden relative flex">
+                <input
+                    type="text"
+                    id="mobileSearchInput"
+                    oninput="handleSearch(this.value)"
+                    placeholder="Search ارشد والی کتاب گھر..."
+                    class="w-full pl-3.5 pr-16 py-2 rounded-l-lg bg-white text-slate-900 outline-none text-sm"
+                >
+                <button id="clearSearchMobile" onclick="clearSearch()" class="hidden absolute right-12 top-1/2 -translate-y-1/2 text-slate-400 p-1">
+                    <i class="fa-solid fa-xmark text-xs"></i>
+                </button>
+                <button type="button" onclick="handleSearch(document.getElementById('mobileSearchInput').value)" class="px-4 bg-[#ffe1d2] text-[#f85606] rounded-r-lg font-bold text-xs">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- DARAZ STOREFRONT PROFILE HEADER CARD -->
+    <section class="bg-white border-b border-stone-200 shadow-xs">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 bg-gradient-to-r from-[#fff5f0] via-white to-[#fff5f0] border border-orange-200 rounded-xl p-4">
+                <div class="flex items-center gap-4">
+                    <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-xl bg-white border-2 border-[#f85606] text-[#f85606] flex flex-col items-center justify-center shadow">
+                        <span class="font-urdu font-bold text-base leading-none">ارشد</span>
+                        <span class="text-[8px] font-extrabold uppercase text-slate-700 mt-1">Kitab Ghar</span>
+                    </div>
+                    <div>
+                        <div class="flex flex-wrap items-center gap-2">
+                            <h2 class="font-urdu font-bold text-lg sm:text-2xl text-slate-900">ارشد والی کتاب گھر</h2>
+                            <span class="px-2.5 py-0.5 rounded bg-[#f85606] text-white text-[11px] font-bold">Daraz Mall Verified</span>
+                        </div>
+                        <div class="flex flex-wrap items-center gap-3 text-xs text-slate-600 mt-1">
+                            <span class="font-semibold text-emerald-700"><i class="fa-solid fa-thumbs-up mr-1"></i>99% Positive Seller Ratings</span>
+                            <span>•</span>
+                            <span><i class="fa-solid fa-truck-fast text-[#f85606] mr-1"></i>98% Ship on Time</span>
+                            <span>•</span>
+                            <span><i class="fa-solid fa-location-dot text-[#f85606] mr-1"></i>Arshad Wali Kitab Ghar & All Pakistan</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="flex items-center gap-2.5">
+                    <a href="https://wa.me/923335748364?text=Assalam-o-Alaikum%20Arshad%20Wali%20Kitab%20Ghar!%20Mujhe%20store%20se%20order%20karna%20hai." target="_blank" class="px-4 py-2.5 rounded-lg bg-[#f85606] hover:bg-[#d94802] text-white text-xs sm:text-sm font-bold transition flex items-center gap-2 shadow-sm">
+                        <i class="fa-brands fa-whatsapp text-base"></i>
+                        <span>Chat Now (+92 333 5748364)</span>
+                    </a>
+                    <button onclick="selectCategoryAndScroll('All Books')" class="px-4 py-2.5 rounded-lg bg-white hover:bg-orange-50 text-[#f85606] border border-[#f85606] text-xs sm:text-sm font-bold transition">
+                        All Items
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. DARAZ HERO BANNER CAROUSEL -->
+    <section id="top" class="relative overflow-hidden bg-gradient-to-r from-[#2e1508] via-[#4a1c07] to-[#f85606] text-white">
+        <div class="islamic-pattern absolute inset-0 pointer-events-none"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 relative z-10">
+            <div id="heroCarouselContainer" class="min-h-[300px] sm:min-h-[320px] flex items-center">
+                <!-- Rendered dynamically via JS -->
+            </div>
+
+            <!-- Carousel Controls -->
+            <div class="flex items-center justify-between mt-6 pt-4 border-t border-white/15">
+                <div id="heroDots" class="flex items-center gap-2"></div>
+                <div class="flex items-center gap-2">
+                    <button onclick="prevHeroSlide()" aria-label="Previous slide" class="w-9 h-9 rounded-full bg-white/15 hover:bg-white/25 flex items-center justify-center transition">
+                        <i class="fa-solid fa-chevron-left text-xs"></i>
+                    </button>
+                    <button onclick="nextHeroSlide()" aria-label="Next slide" class="w-9 h-9 rounded-full bg-white/15 hover:bg-white/25 flex items-center justify-center transition">
+                        <i class="fa-solid fa-chevron-right text-xs"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. DARAZ FLASH SALE & CATEGORY SHOWCASE -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6">
+        <div class="bg-white rounded-xl border border-stone-200 shadow-xs p-4 sm:p-5">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-4 border-b border-stone-100">
+                <div class="flex items-center gap-3">
+                    <span class="px-3 py-1 rounded bg-[#f85606] text-white font-heading font-extrabold text-xs uppercase tracking-wider">Flash Deals</span>
+                    <h3 class="font-urdu font-bold text-base sm:text-lg text-slate-900">ارشد والی کتاب گھر — خاص مجموعہ</h3>
+                </div>
+                <div class="flex items-center gap-2 text-xs font-semibold text-slate-600">
+                    <span>WhatsApp Order:</span>
+                    <a href="https://wa.me/923335748364" target="_blank" class="px-2.5 py-1 rounded bg-orange-50 text-[#f85606] font-bold hover:bg-orange-100 transition">+92 333 5748364</a>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 pt-4">
+                <button onclick="selectCategoryAndScroll('Islamic Books')" class="group p-3 rounded-xl bg-stone-50 hover:bg-orange-50 border border-stone-200 hover:border-[#f85606] text-center transition">
+                    <div class="w-11 h-11 mx-auto rounded-full bg-orange-100 text-[#f85606] flex items-center justify-center text-lg mb-2 group-hover:scale-105 transition">
+                        <i class="fa-solid fa-book-open"></i>
+                    </div>
+                    <p class="font-urdu font-bold text-xs text-slate-900">القاموس الوحید و کتب</p>
+                    <p class="text-[11px] text-slate-500 mt-0.5">Islamic Books</p>
+                </button>
+
+                <button onclick="selectCategoryAndScroll('Quran-e-Pak')" class="group p-3 rounded-xl bg-stone-50 hover:bg-orange-50 border border-stone-200 hover:border-[#f85606] text-center transition">
+                    <div class="w-11 h-11 mx-auto rounded-full bg-orange-100 text-[#f85606] flex items-center justify-center text-lg mb-2 group-hover:scale-105 transition">
+                        <i class="fa-solid fa-quran"></i>
+                    </div>
+                    <p class="font-urdu font-bold text-xs text-slate-900">قرآن پاک</p>
+                    <p class="text-[11px] text-slate-500 mt-0.5">Quran-e-Pak</p>
+                </button>
+
+                <button onclick="selectCategoryAndScroll('Fancy Quran-e-Pak')" class="group p-3 rounded-xl bg-stone-50 hover:bg-orange-50 border border-stone-200 hover:border-[#f85606] text-center transition">
+                    <div class="w-11 h-11 mx-auto rounded-full bg-orange-100 text-[#f85606] flex items-center justify-center text-lg mb-2 group-hover:scale-105 transition">
+                        <i class="fa-solid fa-gem"></i>
+                    </div>
+                    <p class="font-urdu font-bold text-xs text-slate-900">فینسی قرآن پاک</p>
+                    <p class="text-[11px] text-slate-500 mt-0.5">Fancy Quran</p>
+                </button>
+
+                <button onclick="selectCategoryAndScroll('Jaynamaz')" class="group p-3 rounded-xl bg-stone-50 hover:bg-orange-50 border border-stone-200 hover:border-[#f85606] text-center transition">
+                    <div class="w-11 h-11 mx-auto rounded-full bg-orange-100 text-[#f85606] flex items-center justify-center text-lg mb-2 group-hover:scale-105 transition">
+                        <i class="fa-solid fa-mosque"></i>
+                    </div>
+                    <p class="font-urdu font-bold text-xs text-slate-900">جائے نماز</p>
+                    <p class="text-[11px] text-slate-500 mt-0.5">Jaynamaz</p>
+                </button>
+
+                <button onclick="selectCategoryAndScroll('Attar & Fragrance')" class="group p-3 rounded-xl bg-stone-50 hover:bg-orange-50 border border-stone-200 hover:border-[#f85606] text-center transition">
+                    <div class="w-11 h-11 mx-auto rounded-full bg-orange-100 text-[#f85606] flex items-center justify-center text-lg mb-2 group-hover:scale-105 transition">
+                        <i class="fa-solid fa-spray-can-sparkles"></i>
+                    </div>
+                    <p class="font-urdu font-bold text-xs text-slate-900">عطر</p>
+                    <p class="text-[11px] text-slate-500 mt-0.5">Attar & Oil</p>
+                </button>
+
+                <button onclick="selectCategoryAndScroll('Tasbeeh Counter')" class="group p-3 rounded-xl bg-stone-50 hover:bg-orange-50 border border-stone-200 hover:border-[#f85606] text-center transition">
+                    <div class="w-11 h-11 mx-auto rounded-full bg-orange-100 text-[#f85606] flex items-center justify-center text-lg mb-2 group-hover:scale-105 transition">
+                        <i class="fa-solid fa-circle-dot"></i>
+                    </div>
+                    <p class="font-urdu font-bold text-xs text-slate-900">تسبیح کاؤنٹر</p>
+                    <p class="text-[11px] text-slate-500 mt-0.5">Tasbeeh Counter</p>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. MAIN CATALOG & DARAZ PRODUCT GRID -->
+    <main id="catalogSection" class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <!-- Section Header & Sort Controls -->
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
+            <div>
+                <span class="text-xs font-extrabold uppercase tracking-widest text-[#f85606]">Daraz Official Storefront</span>
+                <h2 id="catalogHeading" class="font-heading text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">All Store Items</h2>
+                <p id="resultsCountText" class="text-sm text-slate-600 mt-1">Showing items</p>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-3">
+                <label for="sortSelect" class="text-xs font-semibold text-slate-600 uppercase tracking-wider">Sort by:</label>
+                <select id="sortSelect" onchange="handleSort(this.value)" class="bg-white border border-stone-300 rounded-lg px-3.5 py-2 text-sm font-medium text-slate-800 outline-none focus:border-[#f85606] cursor-pointer">
+                    <option value="featured">Featured</option>
+                    <option value="price-asc">Price: Low to High</option>
+                    <option value="price-desc">Price: High to Low</option>
+                    <option value="title-asc">Name: A to Z</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- Category Filter Pills -->
+        <div id="categoryTabs" class="flex items-center gap-2 overflow-x-auto pb-3 mb-6">
+            <!-- Rendered via JS -->
+        </div>
+
+        <!-- Active Search / Filter Banner -->
+        <div id="activeFilterBar" class="hidden mb-6 p-3.5 rounded-xl bg-white border border-orange-200 flex flex-wrap items-center justify-between gap-3 shadow-xs">
+            <div class="flex items-center gap-2 text-sm text-slate-700">
+                <i class="fa-solid fa-filter text-[#f85606]"></i>
+                <span id="activeFilterLabel">Filtered results</span>
+            </div>
+            <button onclick="resetFilters()" class="text-xs font-bold text-[#f85606] hover:text-[#d94802] underline">
+                Reset All Filters
+            </button>
+        </div>
+
+        <!-- Daraz 5-Column Product Grid -->
+        <div id="booksGrid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-3.5 sm:gap-4">
+            <!-- Product cards rendered via JS -->
+        </div>
+
+        <!-- Empty State -->
+        <div id="emptyState" class="hidden text-center py-16 px-4 bg-white rounded-xl border border-stone-200">
+            <div class="w-16 h-16 rounded-full bg-orange-50 text-[#f85606] flex items-center justify-center mx-auto mb-4 text-2xl">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+            <h3 class="font-heading text-xl font-bold text-slate-900 mb-1">No matching items found</h3>
+            <p class="text-sm text-slate-600 max-w-md mx-auto mb-5">
+                Try searching for another keyword like "القاموس الوحید", "قرآن پاک", "فینسی قرآن پاک", "جائے نماز", "عطر", or "تسبیح کاؤنٹر".
+            </p>
+            <button onclick="resetFilters()" class="px-5 py-2.5 rounded-lg bg-[#f85606] hover:bg-[#d94802] text-white font-semibold text-sm transition">
+                Show All Items
+            </button>
+        </div>
+    </main>
+
+    <!-- DARAZ VOUCHER / BULK ORDER BANNER -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-12">
+        <div class="rounded-xl bg-gradient-to-r from-[#f85606] via-[#e04800] to-[#2e1508] p-6 sm:p-8 text-white relative overflow-hidden shadow-lg">
+            <div class="relative z-10 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
+                <div class="max-w-2xl">
+                    <span class="inline-block px-3 py-1 rounded bg-white text-[#f85606] text-xs font-extrabold uppercase tracking-wider mb-2.5">
+                        ارشد والی کتاب گھر • Madaris & Bulk Orders
+                    </span>
+                    <h3 class="font-heading text-xl sm:text-2xl font-extrabold mb-1.5">
+                        القاموس الوحید (کالی و نیلی جلد)، قرآن پاک، جائے نماز، عطر و تسبیح کاؤنٹر
+                    </h3>
+                    <p class="text-orange-100 text-xs sm:text-sm leading-relaxed">
+                        ارشد والی کتاب گھر se poore Pakistan mein madrassah sets, gift Quran-e-Pak, velvet jaynamaz, attar, aur digital tasbeeh counters ke liye aaj hi rabta karein۔
+                    </p>
+                </div>
+                <div class="flex flex-wrap items-center gap-3 shrink-0">
+                    <a href="https://wa.me/923335748364?text=Assalam-o-Alaikum%20Arshad%20Wali%20Kitab%20Ghar!%20Mujhe%20books%20aur%20items%20ke%20order%20ki%20details%20chahiye." target="_blank" class="px-5 py-3 rounded-lg bg-white hover:bg-orange-50 text-[#f85606] font-extrabold text-sm shadow transition flex items-center gap-2">
+                        <i class="fa-brands fa-whatsapp text-lg"></i>
+                        <span>Order on WhatsApp</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. DARAZ FOOTER -->
+    <footer class="bg-[#2e1508] text-orange-100 border-t-4 border-[#f85606]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Brand Info -->
+                <div>
+                    <div class="flex items-center gap-3 mb-3">
+                        <div class="w-11 h-11 rounded-lg bg-white text-[#f85606] flex flex-col items-center justify-center shadow">
+                            <span class="font-urdu font-bold text-sm leading-none">ارشد</span>
+                            <span class="text-[8px] font-extrabold text-slate-700">Kitab Ghar</span>
+                        </div>
+                        <div>
+                            <h4 class="font-urdu font-bold text-white text-base">ارشد والی کتاب گھر</h4>
+                            <p class="text-orange-300 text-xs">Arshad Wali Kitab Ghar</p>
+                        </div>
+                    </div>
+                    <p class="text-xs sm:text-sm text-orange-100/80 leading-relaxed mb-4">
+                        ارشد والی کتاب گھر se القاموس الوحید (کالی و نیلی جلد)، قرآن پاک، فینسی قرآن پاک، جائے نماز، عطر، اور تسبیح کاؤنٹر باآسانی منگوائیں۔
+                    </p>
+                    <div class="flex items-center gap-2.5">
+                        <a href="#top" aria-label="Facebook" class="w-9 h-9 rounded-lg bg-white/10 hover:bg-[#f85606] text-white flex items-center justify-center transition"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#top" aria-label="Instagram" class="w-9 h-9 rounded-lg bg-white/10 hover:bg-[#f85606] text-white flex items-center justify-center transition"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://wa.me/923335748364" target="_blank" aria-label="WhatsApp" class="w-9 h-9 rounded-lg bg-white/10 hover:bg-[#f85606] text-white flex items-center justify-center transition"><i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <!-- Categories -->
+                <div>
+                    <h5 class="font-heading font-bold text-white text-sm uppercase tracking-wider mb-3">Top Categories</h5>
+                    <ul class="space-y-2 text-xs sm:text-sm text-orange-100/80">
+                        <li><button onclick="selectCategoryAndScroll('Islamic Books')" class="hover:text-amber-300 transition">Islamic Books (القاموس الوحید)</button></li>
+                        <li><button onclick="selectCategoryAndScroll('Quran-e-Pak')" class="hover:text-amber-300 transition">Quran-e-Pak (قرآن پاک)</button></li>
+                        <li><button onclick="selectCategoryAndScroll('Fancy Quran-e-Pak')" class="hover:text-amber-300 transition">Fancy Quran-e-Pak (فینسی قرآن پاک)</button></li>
+                        <li><button onclick="selectCategoryAndScroll('Jaynamaz')" class="hover:text-amber-300 transition">Jaynamaz (جائے نماز)</button></li>
+                        <li><button onclick="selectCategoryAndScroll('Attar & Fragrance')" class="hover:text-amber-300 transition">Attar & Fragrance (عطر)</button></li>
+                        <li><button onclick="selectCategoryAndScroll('Tasbeeh Counter')" class="hover:text-amber-300 transition">Tasbeeh Counter (تسبیح کاؤنٹر)</button></li>
+                    </ul>
+                </div>
+
+                <!-- Contact & Helpline -->
+                <div>
+                    <h5 class="font-heading font-bold text-white text-sm uppercase tracking-wider mb-3">Customer Care</h5>
+                    <ul class="space-y-2.5 text-xs sm:text-sm text-orange-100/80">
+                        <li class="flex items-start gap-2.5">
+                            <i class="fa-solid fa-location-dot text-[#f85606] mt-1"></i>
+                            <span>ارشد والی کتاب گھر، پاکستان</span>
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <i class="fa-solid fa-phone text-[#f85606]"></i>
+                            <span>+92 333 5748364</span>
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <i class="fa-brands fa-whatsapp text-[#f85606]"></i>
+                            <a href="https://wa.me/923335748364" target="_blank" class="hover:text-amber-300 transition">+92 333 5748364 (WhatsApp)</a>
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <i class="fa-solid fa-truck text-[#f85606]"></i>
+                            <span>Nationwide COD & JazzCash</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Dedicated JazzCash Payment Details Box -->
+                <div>
+                    <h5 class="font-heading font-bold text-white text-sm uppercase tracking-wider mb-3">Payment Methods</h5>
+                    <div class="bg-black/30 border border-[#f85606]/60 rounded-xl p-4 space-y-2 text-xs">
+                        <div class="flex items-center justify-between text-amber-300 font-bold uppercase tracking-wider">
+                            <span><i class="fa-solid fa-wallet mr-1.5"></i>JazzCash</span>
+                            <span class="px-2 py-0.5 rounded bg-[#f85606] text-white text-[10px]">Verified</span>
+                        </div>
+                        <div class="pt-1 border-t border-white/10 space-y-1 text-orange-100">
+                            <p><span class="text-orange-200/70">Account Title:</span> <strong class="text-white">Arshad Wali Kitab Ghar</strong></p>
+                            <p><span class="text-orange-200/70">JazzCash No:</span> <strong class="text-amber-300 font-mono text-sm">03335748364</strong></p>
+                        </div>
+                        <button type="button" onclick="copyBankAccountNumber()" class="mt-2 w-full py-2 px-3 rounded-lg bg-[#f85606] hover:bg-[#d94802] text-white font-bold text-xs transition flex items-center justify-center gap-1.5">
+                            <i class="fa-regular fa-copy"></i>
+                            <span>Copy JazzCash Number</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-8 pt-5 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-orange-200/70">
+                <p>© 2026 ارشد والی کتاب گھر (Arshad Wali Kitab Ghar). All Rights Reserved.</p>
+                <p>WhatsApp & JazzCash: +92 333 5748364 • Cash on Delivery</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- FLOATING WHATSAPP ORDER BUTTON -->
+    <a href="https://wa.me/923335748364?text=Assalam-o-Alaikum%20Arshad%20Wali%20Kitab%20Ghar!%20Mujhe%20order%20karna%20hai." target="_blank" aria-label="Chat on WhatsApp" class="fixed bottom-5 right-5 z-30 flex items-center gap-2.5 bg-[#f85606] hover:bg-[#d94802] text-white px-4 py-3 rounded-full shadow-2xl border-2 border-white/40 transition transform hover:scale-105">
+        <i class="fa-brands fa-whatsapp text-2xl"></i>
+        <span class="hidden sm:inline font-bold text-sm">WhatsApp: +92 333 5748364</span>
+    </a>
+
+    <!-- 9. SLIDE-OUT SHOPPING CART & COD DRAWER -->
+    <div id="cartBackdrop" onclick="toggleCartDrawer(false)" class="fixed inset-0 bg-black/55 backdrop-blur-xs z-40 hidden transition-opacity"></div>
+    <aside id="cartDrawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-white z-50 shadow-2xl transform translate-x-full transition-transform duration-300 flex flex-col">
+        <div class="px-5 py-4 bg-[#f85606] text-white flex items-center justify-between">
+            <div class="flex items-center gap-2.5">
+                <i class="fa-solid fa-cart-shopping text-lg"></i>
+                <h3 class="font-heading font-bold text-base">Shopping Cart (<span id="drawerCartCount">0</span>)</h3>
+            </div>
+            <button onclick="toggleCartDrawer(false)" aria-label="Close Cart" class="w-8 h-8 rounded-lg bg-white/15 hover:bg-white/25 flex items-center justify-center transition">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+
+        <div class="px-5 py-2.5 bg-orange-50 border-b border-orange-100 text-xs text-slate-700">
+            <p id="freeShippingText" class="mb-1.5">Add <span class="font-bold text-[#f85606]">Rs. 3,000</span> more for <strong>FREE Nationwide Delivery</strong></p>
+            <div class="w-full h-1.5 bg-orange-200 rounded-full overflow-hidden">
+                <div id="freeShippingBar" class="h-full bg-[#f85606] transition-all duration-300" style="width: 0%"></div>
+            </div>
+        </div>
+
+        <div id="cartItemsContainer" class="flex-1 overflow-y-auto p-5 space-y-3 bg-stone-50">
+            <!-- Cart items rendered via JS -->
+        </div>
+
+        <div id="cartCheckoutSection" class="hidden border-t border-stone-200 bg-white p-5 space-y-4 max-h-[55vh] overflow-y-auto">
+            <div class="space-y-1.5 text-sm">
+                <div class="flex justify-between text-slate-600">
+                    <span>Subtotal</span>
+                    <span id="cartSubtotal" class="font-semibold text-slate-900">Rs. 0</span>
+                </div>
+                <div class="flex justify-between text-slate-600">
+                    <span>Delivery Charges</span>
+                    <span id="cartShipping" class="font-semibold text-slate-900">Rs. 250</span>
+                </div>
+                <div class="flex justify-between text-base font-extrabold text-slate-900 pt-2 border-t border-stone-100">
+                    <span>Grand Total</span>
+                    <span id="cartGrandTotal" class="text-[#f85606]">Rs. 0</span>
+                </div>
+            </div>
+
+            <!-- Bank Payment Details Card (JazzCash) -->
+            <div class="p-3.5 rounded-xl bg-orange-50 border border-orange-200 text-xs space-y-1.5">
+                <div class="flex items-center justify-between">
+                    <span class="font-bold text-slate-900 uppercase tracking-wider flex items-center gap-1.5">
+                        <i class="fa-solid fa-wallet text-[#f85606]"></i>
+                        JazzCash Payment Details
+                    </span>
+                    <button type="button" onclick="copyBankAccountNumber()" class="px-2.5 py-1 rounded-md bg-[#f85606] hover:bg-[#d94802] text-white font-bold text-[11px] transition flex items-center gap-1">
+                        <i class="fa-regular fa-copy"></i>
+                        <span>Copy No.</span>
+                    </button>
+                </div>
+                <p class="text-slate-700"><span class="text-slate-500">Account Title:</span> <strong>Arshad Wali Kitab Ghar</strong></p>
+                <p class="text-slate-700"><span class="text-slate-500">JazzCash Number:</span> <strong class="font-mono text-slate-950">03335748364</strong></p>
+            </div>
+
+            <!-- Customer Details Form -->
+            <form id="codOrderForm" onsubmit="placeCODOrder(event)" class="space-y-3">
+                <p class="text-xs font-bold uppercase tracking-wider text-slate-700 flex items-center gap-1.5">
+                    <i class="fa-solid fa-truck text-[#f85606]"></i>
+                    Order & Delivery Details
+                </p>
+                <div>
+                    <input type="text" id="custName" required placeholder="Full Name *" class="w-full px-3.5 py-2 rounded-lg border border-stone-300 bg-white text-sm outline-none focus:border-[#f85606]">
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                    <input type="tel" id="custPhone" required placeholder="Mobile / WhatsApp *" class="w-full px-3.5 py-2 rounded-lg border border-stone-300 bg-white text-sm outline-none focus:border-[#f85606]">
+                    <input type="text" id="custCity" required placeholder="City (e.g. Gujranwala / Lahore) *" class="w-full px-3.5 py-2 rounded-lg border border-stone-300 bg-white text-sm outline-none focus:border-[#f85606]">
+                </div>
+                <div>
+                    <input type="text" id="custAddress" required placeholder="Complete Delivery Address *" class="w-full px-3.5 py-2 rounded-lg border border-stone-300 bg-white text-sm outline-none focus:border-[#f85606]">
+                </div>
+                <div>
+                    <select id="paymentMethodSelect" class="w-full px-3.5 py-2 rounded-lg border border-stone-300 bg-white text-sm outline-none focus:border-[#f85606]">
+                        <option value="Cash on Delivery (COD)">Cash on Delivery (COD)</option>
+                        <option value="JazzCash — 03335748364">JazzCash — 03335748364</option>
+                    </select>
+                </div>
+                <button type="submit" class="w-full py-3 rounded-lg bg-[#f85606] hover:bg-[#d94802] text-white font-bold text-sm shadow transition flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-circle-check"></i>
+                    <span>Confirm Order</span>
+                </button>
+                <button type="button" onclick="orderCartViaWhatsApp()" class="w-full py-2.5 rounded-lg bg-emerald-700 hover:bg-emerald-800 text-white font-bold text-xs transition flex items-center justify-center gap-2">
+                    <i class="fa-brands fa-whatsapp text-base"></i>
+                    <span>Send Order on WhatsApp (+92 333 5748364)</span>
+                </button>
+            </form>
+        </div>
+    </aside>
+
+    <!-- 10. QUICK VIEW MODAL -->
+    <div id="quickViewModal" onclick="if(event.target === this) closeQuickView()" class="fixed inset-0 bg-black/60 backdrop-blur-xs z-50 hidden items-center justify-center p-4 overflow-y-auto">
+        <div id="quickViewContent" class="bg-white rounded-2xl max-w-3xl w-full overflow-hidden shadow-2xl my-auto">
+            <!-- Populated dynamically via JS -->
+        </div>
+    </div>
+
+    <!-- 11. SELLER CENTER / ADMIN PANEL MODAL -->
+    <div id="adminModal" onclick="if(event.target === this) closeAdminModal()" class="fixed inset-0 bg-black/60 backdrop-blur-xs z-50 hidden items-center justify-center p-4 overflow-y-auto">
+        <div class="bg-white rounded-2xl max-w-5xl w-full overflow-hidden shadow-2xl my-auto">
+            <!-- Admin Header -->
+            <div class="px-6 py-4 bg-[#f85606] text-white flex items-center justify-between">
+                <div class="flex items-center gap-3">
+                    <i class="fa-solid fa-sliders text-xl text-amber-200"></i>
+                    <div>
+                        <h3 class="font-heading font-bold text-lg">ارشد والی کتاب گھر — Seller Center</h3>
+                        <p class="text-xs text-orange-100">Manage Products, Banner Slides & Customer Orders</p>
+                    </div>
+                </div>
+                <button onclick="closeAdminModal()" aria-label="Close Seller Center" class="w-8 h-8 rounded-lg bg-white/15 hover:bg-white/25 flex items-center justify-center transition">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <!-- Admin Lock Screen (PIN is kept private and not shown on the panel) -->
+            <div id="adminLoginScreen" class="p-8 text-center max-w-md mx-auto">
+                <div class="w-14 h-14 rounded-2xl bg-orange-50 text-[#f85606] flex items-center justify-center mx-auto mb-4 text-2xl">
+                    <i class="fa-solid fa-lock"></i>
+                </div>
+                <h4 class="font-heading text-xl font-bold text-slate-900 mb-1">Admin Panel Login</h4>
+                <p class="text-sm text-slate-600 mb-5">Enter your 4-digit Admin PIN to manage products, banners, and orders.</p>
+                <form onsubmit="verifyAdminPin(event)" class="space-y-3">
+                    <input type="password" id="adminPinInput" required placeholder="Enter Admin PIN" class="w-full px-4 py-2.5 rounded-lg border border-stone-300 text-center tracking-widest font-bold outline-none focus:border-[#f85606]">
+                    <p id="adminPinError" class="text-xs text-red-600 hidden">Incorrect Admin PIN. Please try again.</p>
+                    <button type="submit" class="w-full py-2.5 rounded-lg bg-[#f85606] hover:bg-[#d94802] text-white font-bold text-sm transition">
+                        Unlock Admin Panel
+                    </button>
+                </form>
+            </div>
+
+            <!-- Admin Workspace -->
+            <div id="adminDashboard" class="hidden p-6 max-h-[82vh] overflow-y-auto">
+                <!-- Admin Tabs -->
+                <div class="flex flex-wrap items-center justify-between gap-3 pb-4 mb-6 border-b border-stone-200">
+                    <div class="flex flex-wrap items-center gap-2">
+                        <button id="adminTabAddBook" onclick="switchAdminTab('addBook')" class="px-4 py-2 rounded-lg bg-[#f85606] text-white text-xs font-bold transition">
+                            <i class="fa-solid fa-plus mr-1.5"></i><span id="addBookTabLabel">Add Product</span>
+                        </button>
+                        <button id="adminTabManageBooks" onclick="switchAdminTab('manageBooks')" class="px-4 py-2 rounded-lg bg-stone-100 hover:bg-stone-200 text-slate-700 text-xs font-bold transition">
+                            <i class="fa-solid fa-boxes-stacked mr-1.5"></i>Products (<span id="adminBookCount">0</span>)
+                        </button>
+                        <button id="adminTabBanners" onclick="switchAdminTab('banners')" class="px-4 py-2 rounded-lg bg-stone-100 hover:bg-stone-200 text-slate-700 text-xs font-bold transition">
+                            <i class="fa-solid fa-images mr-1.5"></i>Banners (<span id="adminBannerCount">0</span>)
+                        </button>
+                        <button id="adminTabOrders" onclick="switchAdminTab('orders')" class="px-4 py-2 rounded-lg bg-stone-100 hover:bg-stone-200 text-slate-700 text-xs font-bold transition">
+                            <i class="fa-solid fa-box-open mr-1.5"></i>Orders (<span id="adminOrderCount">0</span>)
+                        </button>
+                    </div>
+                    <button onclick="resetDemoCatalog()" class="text-xs font-semibold text-amber-700 hover:text-amber-800 underline">
+                        Restore Default Store Items
+                    </button>
+                </div>
+
+                <!-- Tab 1: Add / Edit Product Form -->
+                <form id="addBookForm" onsubmit="saveBookFromAdmin(event)" class="space-y-4">
+                    <input type="hidden" id="editingBookId" value="">
+                    <div class="flex items-center justify-between">
+                        <h4 id="productFormHeading" class="font-heading font-bold text-base text-slate-900">Add New Product</h4>
+                        <button type="button" id="cancelEditBookBtn" onclick="cancelEditBook()" class="hidden text-xs font-bold text-slate-600 hover:text-slate-900 underline">
+                            Cancel Edit
+                        </button>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-700 mb-1">Item / Book Title *</label>
+                            <input type="text" id="bookTitleInput" required placeholder="e.g. القاموس الوحید — کالی جلد" class="w-full px-3.5 py-2 rounded-lg border border-stone-300 text-sm outline-none focus:border-[#f85606]">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-700 mb-1">Urdu Title (اردو عنوان)</label>
+                            <input type="text" id="bookUrduTitleInput" placeholder="e.g. القاموس الوحید — کالی جلد" class="w-full px-3.5 py-2 rounded-lg border border-stone-300 text-sm font-urdu outline-none focus:border-[#f85606]">
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-700 mb-1">Author / Brand *</label>
+                            <input type="text" id="bookAuthorInput" required placeholder="e.g. ارشد والی کتاب گھر" class="w-full px-3.5 py-2 rounded-lg border border-stone-300 text-sm outline-none focus:border-[#f85606]">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-700 mb-1">Category *</label>
+                            <select id="bookCategoryInput" class="w-full px-3.5 py-2 rounded-lg border border-stone-300 bg-white text-sm outline-none focus:border-[#f85606]">
+                                <option value="Islamic Books">Islamic Books (القاموس الوحید و کتب)</option>
+                                <option value="Quran-e-Pak">Quran-e-Pak (قرآن پاک)</option>
+                                <option value="Fancy Quran-e-Pak">Fancy Quran-e-Pak (فینسی قرآن پاک)</option>
+                                <option value="Jaynamaz">Jaynamaz (جائے نماز)</option>
+                                <option value="Attar & Fragrance">Attar & Fragrance (عطر)</option>
+                                <option value="Tasbeeh Counter">Tasbeeh Counter (تسبیح کاؤنٹر)</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-700 mb-1">Price (PKR) *</label>
+                            <input type="number" id="bookPriceInput" required min="50" placeholder="e.g. 1450" class="w-full px-3.5 py-2 rounded-lg border border-stone-300 text-sm outline-none focus:border-[#f85606]">
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-4 gap-4">
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-700 mb-1">Old Price (Optional)</label>
+                            <input type="number" id="bookOldPriceInput" min="0" placeholder="e.g. 1750" class="w-full px-3.5 py-2 rounded-lg border border-stone-300 text-sm outline-none focus:border-[#f85606]">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-700 mb-1">Type / Binding</label>
+                            <input type="text" id="bookBindingInput" value="Hardcover / Gift Box" class="w-full px-3.5 py-2 rounded-lg border border-stone-300 text-sm outline-none focus:border-[#f85606]">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-700 mb-1">Specs / Size</label>
+                            <input type="text" id="bookPagesInput" value="Standard Size" class="w-full px-3.5 py-2 rounded-lg border border-stone-300 text-sm outline-none focus:border-[#f85606]">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-700 mb-1">Card Theme</label>
+                            <select id="bookThemeInput" class="w-full px-3.5 py-2 rounded-lg border border-stone-300 bg-white text-sm outline-none focus:border-[#f85606]">
+                                <option value="emerald">Emerald & Gold</option>
+                                <option value="navy">Royal Navy & Gold</option>
+                                <option value="maroon">Burgundy & Gold</option>
+                                <option value="teal">Teal & Gold</option>
+                                <option value="amber">Warm Amber</option>
+                            </select>
+                        </div>
+                    </div>
+                    <!-- Direct Choose an Image Upload for Product (Up to 6+ pictures) -->
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-700 mb-1">Product Pictures (Choose up to 6+ Images)</label>
+                        <div class="flex flex-wrap items-center gap-3">
+                            <label for="bookCoverFileInput" class="cursor-pointer px-4 py-2 rounded-lg border border-dashed border-[#f85606] bg-orange-50 hover:bg-orange-100 text-[#f85606] text-xs font-bold transition flex items-center gap-2">
+                                <i class="fa-solid fa-images"></i>
+                                <span>Choose Images (6+ Allowed)</span>
+                            </label>
+                            <input type="file" id="bookCoverFileInput" accept="image/*" multiple onchange="handleCoverFileUpload(event)" class="text-xs text-slate-600 file:mr-2 file:py-1.5 file:px-3 file:rounded-lg file:border-0 file:text-xs file:font-bold file:bg-[#f85606] file:text-white hover:file:bg-[#d94802]">
+                            <span id="uploadedFileName" class="text-xs text-slate-500">0 / 6+ images selected</span>
+                            <button type="button" id="clearUploadedCoverBtn" onclick="clearUploadedCover()" class="hidden text-xs text-red-600 hover:underline">Clear all photos</button>
+                        </div>
+                        <div id="productGalleryPreviewGrid" class="mt-3 grid grid-cols-3 sm:grid-cols-6 gap-2.5"></div>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-700 mb-1">Description</label>
+                        <textarea id="bookDescInput" rows="2" placeholder="Short description of the item..." class="w-full px-3.5 py-2 rounded-lg border border-stone-300 text-sm outline-none focus:border-[#f85606]"></textarea>
+                    </div>
+
+                    <div class="flex justify-end gap-3 pt-2">
+                        <button type="submit" id="saveBookSubmitBtn" class="px-6 py-2.5 rounded-lg bg-[#f85606] hover:bg-[#d94802] text-white font-bold text-sm shadow transition flex items-center gap-2">
+                            <i class="fa-solid fa-floppy-disk"></i>
+                            <span>Save Product</span>
+                        </button>
+                    </div>
+                </form>
+
+                <!-- Tab 2: Manage Products (Edit / Delete / Save) -->
+                <div id="manageBooksPanel" class="hidden">
+                    <div class="overflow-x-auto border border-stone-200 rounded-xl">
+                        <table class="w-full text-left border-collapse text-sm">
+                            <thead class="bg-stone-100 text-slate-700 text-xs uppercase">
+                                <tr>
+                                    <th class="py-3 px-4">Product</th>
+                                    <th class="py-3 px-4">Category</th>
+                                    <th class="py-3 px-4">Price</th>
+                                    <th class="py-3 px-4 text-right">Edit / Delete</th>
+                                </tr>
+                            </thead>
+                            <tbody id="adminBooksTableBody" class="divide-y divide-stone-100"></tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Tab 3: Sliding Banner Manager (Choose an Image, Add, Edit, Delete) -->
+                <div id="bannersPanel" class="hidden space-y-6">
+                    <form id="bannerSlideForm" onsubmit="saveBannerFromAdmin(event)" class="p-4 rounded-xl bg-stone-50 border border-stone-200 space-y-4">
+                        <input type="hidden" id="editingBannerId" value="">
+                        <div class="flex items-center justify-between">
+                            <h4 id="bannerFormHeading" class="font-heading font-bold text-sm text-slate-900">Add Sliding Banner Image</h4>
+                            <button type="button" id="cancelEditBannerBtn" onclick="cancelEditBanner()" class="hidden text-xs font-bold text-slate-600 hover:text-slate-900 underline">
+                                Cancel Edit
+                            </button>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-700 mb-1">Banner Heading *</label>
+                                <input type="text" id="bannerTitleInput" required placeholder="e.g. نئی آمد — القاموس الوحید و فینسی قرآن پاک" class="w-full px-3.5 py-2 rounded-lg border border-stone-300 bg-white text-sm outline-none focus:border-[#f85606]">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-700 mb-1">Urdu Caption</label>
+                                <input type="text" id="bannerUrduInput" placeholder="e.g. ارشد والی کتاب گھر — خصوصی آفر" class="w-full px-3.5 py-2 rounded-lg border border-stone-300 bg-white text-sm font-urdu outline-none focus:border-[#f85606]">
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-700 mb-1">Category Link</label>
+                                <select id="bannerCategoryInput" class="w-full px-3.5 py-2 rounded-lg border border-stone-300 bg-white text-sm outline-none focus:border-[#f85606]">
+                                    <option value="All Books">All Items</option>
+                                    <option value="Islamic Books">Islamic Books</option>
+                                    <option value="Quran-e-Pak">Quran-e-Pak</option>
+                                    <option value="Fancy Quran-e-Pak">Fancy Quran-e-Pak</option>
+                                    <option value="Jaynamaz">Jaynamaz</option>
+                                    <option value="Attar & Fragrance">Attar & Fragrance</option>
+                                    <option value="Tasbeeh Counter">Tasbeeh Counter</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-700 mb-1">Button Text</label>
+                                <input type="text" id="bannerCtaInput" value="Shop Now" class="w-full px-3.5 py-2 rounded-lg border border-stone-300 bg-white text-sm outline-none focus:border-[#f85606]">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-700 mb-1">Price / Offer Tag</label>
+                                <input type="text" id="bannerPriceTagInput" value="Special Offer" class="w-full px-3.5 py-2 rounded-lg border border-stone-300 bg-white text-sm outline-none focus:border-[#f85606]">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-700 mb-1">Banner Image (Choose an Image)</label>
+                            <div class="flex flex-wrap items-center gap-3">
+                                <label for="bannerImageFileInput" class="cursor-pointer px-4 py-2 rounded-lg border border-dashed border-[#f85606] bg-orange-50 hover:bg-orange-100 text-[#f85606] text-xs font-bold transition flex items-center gap-2">
+                                    <i class="fa-solid fa-image"></i>
+                                    <span>Choose an Image</span>
+                                </label>
+                                <input type="file" id="bannerImageFileInput" accept="image/*" onchange="handleBannerFileUpload(event)" class="text-xs text-slate-600 file:mr-2 file:py-1.5 file:px-3 file:rounded-lg file:border-0 file:text-xs file:font-bold file:bg-[#f85606] file:text-white hover:file:bg-[#d94802]">
+                                <span id="bannerFileName" class="text-xs text-slate-500">No banner image chosen</span>
+                                <button type="button" id="clearBannerImageBtn" onclick="clearBannerImage()" class="hidden text-xs text-red-600 hover:underline">Remove banner image</button>
+                            </div>
+                        </div>
+
+                        <div class="flex justify-end">
+                            <button type="submit" class="px-5 py-2.5 rounded-lg bg-[#f85606] hover:bg-[#d94802] text-white font-bold text-xs sm:text-sm shadow transition flex items-center gap-2">
+                                <i class="fa-solid fa-floppy-disk"></i>
+                                <span>Save Banner Slide</span>
+                            </button>
+                        </div>
+                    </form>
+
+                    <div id="adminBannersList" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+                </div>
+
+                <!-- Tab 4: Customer Orders List -->
+                <div id="ordersPanel" class="hidden space-y-3"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 12. TOAST NOTIFICATION -->
+    <div id="toastNotification" class="fixed bottom-20 right-5 z-50 transform translate-y-16 opacity-0 pointer-events-none transition-all duration-300">
+        <div class="bg-[#2e1508] text-white border border-[#f85606] px-4 py-3 rounded-xl shadow-2xl flex items-center gap-3 text-sm font-medium">
+            <i id="toastIcon" class="fa-solid fa-circle-check text-amber-300 text-base"></i>
+            <span id="toastMessage">Updated</span>
+        </div>
+    </div>
+
+    <!-- JAVASCRIPT APPLICATION LOGIC -->
+    <script>
+        // SVG Product Card Generator with realistic cover styling
+        function buildRealisticItemVisual({ title, urduTitle, subtitle, badge, variant }) {
+            const palettes = {
+                blackLeather: { bg1: "#18181b", bg2: "#27272a", spine: "#09090b", foil: "#fbbf24", sub: "#e4e4e7" },
+                blueLeather: { bg1: "#172554", bg2: "#1e3a8a", spine: "#0f172a", foil: "#fde047", sub: "#dbeafe" },
+                emeraldGold: { bg1: "#064e3b", bg2: "#065f46", spine: "#022c22", foil: "#fbbf24", sub: "#d1fae5" },
+                maroonVelvet: { bg1: "#4c0519", bg2: "#881337", spine: "#2e020e", foil: "#fcd34d", sub: "#ffe4e6" },
+                pearlIvory: { bg1: "#fffbeb", bg2: "#fef3c7", spine: "#d97706", foil: "#b45309", sub: "#78350f" },
+                attarAmber: { bg1: "#451a03", bg2: "#78350f", spine: "#290f02", foil: "#fbbf24", sub: "#fef3c7" },
+                tasbeehTeal: { bg1: "#134e4a", bg2: "#115e59", spine: "#042f2e", foil: "#5eead4", sub: "#ccfbf1" }
+            };
+            const p = palettes[variant] || palettes.emeraldGold;
+            const isLight = variant === "pearlIvory";
+            const textColor = isLight ? "#451a03" : "#ffffff";
+
+            const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="480" height="600" viewBox="0 0 480 600">
+                <defs>
+                    <linearGradient id="coverGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="${p.bg1}"/>
+                        <stop offset="100%" stop-color="${p.bg2}"/>
+                    </linearGradient>
+                </defs>
+                <rect width="480" height="600" fill="#f5f5f5"/>
+                <ellipse cx="240" cy="566" rx="165" ry="15" fill="#2e1508" opacity="0.18"/>
+                <rect x="74" y="34" width="332" height="520" rx="22" fill="url(#coverGrad)"/>
+                <rect x="74" y="34" width="36" height="520" rx="14" fill="${p.spine}" opacity="0.55"/>
+                <rect x="96" y="56" width="288" height="476" rx="16" fill="none" stroke="${p.foil}" stroke-width="2" stroke-opacity="0.75"/>
+                <text x="248" y="106" text-anchor="middle" fill="${p.foil}" font-family="sans-serif" font-size="13" font-weight="bold" letter-spacing="2">${badge}</text>
+                <rect x="122" y="132" width="252" height="236" rx="14" fill="#000000" fill-opacity="${isLight ? "0.05" : "0.24"}" stroke="${p.foil}" stroke-width="1.3"/>
+                <text x="248" y="196" text-anchor="middle" fill="${p.foil}" font-family="serif" font-size="25" font-weight="bold">${urduTitle}</text>
+                <text x="248" y="242" text-anchor="middle" fill="${textColor}" font-family="sans-serif" font-size="19" font-weight="800">${title}</text>
+                <text x="248" y="286" text-anchor="middle" fill="${p.sub}" font-family="sans-serif" font-size="14">${subtitle}</text>
+                <rect x="148" y="424" width="200" height="36" rx="8" fill="#f85606"/>
+                <text x="248" y="447" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="14" font-weight="bold">ارشد والی کتاب گھر</text>
+                <text x="248" y="494" text-anchor="middle" fill="${p.sub}" font-family="sans-serif" font-size="12">WhatsApp: 0302-8372072</text>
+            </svg>`;
+
+            return "data:image/svg+xml;charset=UTF-8," + encodeURIComponent(svg);
+        }
+
+        const CATEGORIES = [
+            "All Books",
+            "Islamic Books",
+            "Quran-e-Pak",
+            "Fancy Quran-e-Pak",
+            "Jaynamaz",
+            "Attar & Fragrance",
+            "Tasbeeh Counter"
+        ];
+
+        const DEFAULT_HERO_SLIDES = [
+            {
+                id: "slide-1",
+                badge: "ارشد والی کتاب گھر • Daraz Official Store",
+                title: "القاموس الوحید (کالی و نیلی جلد)، قرآن پاک، جائے نماز، عطر و تسبیح",
+                urdu: "ارشد والی کتاب گھر — مستند کتب، فینسی قرآن پاک اور دینی لوازمات",
+                desc: "ارشد والی کتاب گھر se poore Pakistan mein القاموس الوحید (کالی و نیلی جلد)، قرآن پاک، فینسی قرآن پاک، مخملی جائے نماز، عطر، اور ڈیجیٹل تسبیح کاؤنٹر کی بہترین کلیکشن۔",
+                ctaText: "Shop Islamic Books",
+                category: "Islamic Books",
+                highlightBook: "القاموس الوحید — کالی و نیلی جلد",
+                priceTag: "Rs. 2,850",
+                theme: "emerald",
+                customImage: ""
+            },
+            {
+                id: "slide-2",
+                badge: "ارشد والی کتاب گھر • Fancy Quran & Jaynamaz",
+                title: "فینسی قرآن پاک، مخملی جائے نماز اور گفٹ سیٹس",
+                urdu: "نکاح، جہیز اور تحائف کے لیے فینسی قرآن پاک و جائے نماز سیٹس",
+                desc: "Khubsurat velvet, gold-foil aur crystal design wale Fancy Quran-e-Pak aur soft Jaynamaz collection—Cash on Delivery ke sath۔",
+                ctaText: "Shop Fancy Quran-e-Pak",
+                category: "Fancy Quran-e-Pak",
+                highlightBook: "فینسی قرآن پاک — گولڈ ویلویٹ گفٹ ایڈیشن",
+                priceTag: "Rs. 3,450",
+                theme: "maroon",
+                customImage: ""
+            },
+            {
+                id: "slide-3",
+                badge: "ارشد والی کتاب گھر • Attar & Tasbeeh Counter",
+                title: "خوشبودار عطر، جائے نماز اور ڈیجیٹل تسبیح کاؤنٹر",
+                urdu: "مستند عطر، جاے نماز اور روزمرہ ذکر کے لیے تسبیح کاؤنٹر",
+                desc: "Oud, Musk, Rose aur Amber attars ke sath comfortable Jaynamaz aur LED Tasbeeh Counters ab ek hi jagah dastiyab۔",
+                ctaText: "Shop Attar & Fragrance",
+                category: "Attar & Fragrance",
+                highlightBook: "عطر عود و مشک + تسبیح کاؤنٹر کمبو",
+                priceTag: "Rs. 1,150",
+                theme: "amber",
+                customImage: ""
+            }
+        ];
+
+        const DEFAULT_BOOKS = [
+            // Islamic Books — including القاموس الوحید (کالی و نیلی جلد) & 10 items
+            {
+                id: "qamoos-black-1",
+                title: "القاموس الوحید — کالی جلد (Al-Qamoos Al-Waheed Black)",
+                urduTitle: "القاموس الوحید — کالی جلد ایڈیشن",
+                author: "وحید الزماں قاسمی کیرانوی",
+                publisher: "ارشد والی کتاب گھر",
+                category: "Islamic Books",
+                price: 2850,
+                oldPrice: 3300,
+                rating: 5.0,
+                binding: "کالی ریکزین جلد (Black Hardcover)",
+                pages: "1840 Pages • Thick Paper",
+                language: "Arabic - Urdu Dictionary",
+                inStock: true,
+                theme: "navy",
+                customImage: buildRealisticItemVisual({ title: "Al-Qamoos Black", urduTitle: "القاموس الوحید کالی", subtitle: "Arabic to Urdu Dictionary", badge: "KALI JILD", variant: "blackLeather" }),
+                description: "القاموس الوحید کی مضبوط اور نفیس کالی جلد، طلبہ و علماء اور عربی ادب کے شائقین کے لیے معیاری ایڈیشن۔",
+                toc: ["مکمل عربی سے اردو لغت", "کالی مضبوط جلد", "واضح اور دیدہ زیب طباعت"]
+            },
+            {
+                id: "qamoos-blue-2",
+                title: "القاموس الوحید — نیلی جلد (Al-Qamoos Al-Waheed Blue)",
+                urduTitle: "القاموس الوحید — نیلی جلد ایڈیشن",
+                author: "وحید الزماں قاسمی کیرانوی",
+                publisher: "ارشد والی کتاب گھر",
+                category: "Islamic Books",
+                price: 2850,
+                oldPrice: 3300,
+                rating: 5.0,
+                binding: "نیلی ریکزین جلد (Blue Hardcover)",
+                pages: "1840 Pages • Thick Paper",
+                language: "Arabic - Urdu Dictionary",
+                inStock: true,
+                theme: "navy",
+                customImage: buildRealisticItemVisual({ title: "Al-Qamoos Blue", urduTitle: "القاموس الوحید نیلی", subtitle: "Arabic to Urdu Dictionary", badge: "NEELI JILD", variant: "blueLeather" }),
+                description: "القاموس الوحید کی خوبصورت نیلی جلد، ارشد والی کتاب گھر پر باآسانی دستیاب ہے۔",
+                toc: ["مکمل عربی سے اردو لغت", "نیلی نفیس جلد", "مدارس و جامعات کے لیے بہترین"]
+            },
+            {
+                id: "bk-3",
+                title: "Riyad us-Saliheen (ریاض الصالحین)",
+                urduTitle: "ریاض الصالحین — مکمل مع ترجمہ و تشریح",
+                author: "Imam al-Nawawi",
+                publisher: "ادارہ العلم نوشہرہ کینٹ",
+                category: "Islamic Books",
+                price: 1650,
+                oldPrice: 1950,
+                rating: 5.0,
+                binding: "Hardcover",
+                pages: "780 Pages",
+                language: "Arabic / Urdu",
+                inStock: true,
+                theme: "emerald",
+                customImage: "",
+                description: "Essential daily collection of authentic hadiths on character, sincerity, worship, and manners.",
+                toc: ["Sincerity & Intention", "Repentance & Patience", "Manners & Brotherhood"]
+            },
+            {
+                id: "bk-4",
+                title: "Sahih al-Bukhari Complete (صحیح البخاری)",
+                urduTitle: "صحیح البخاری شریف — مکمل جلد",
+                author: "Imam Muhammad ibn Ismail al-Bukhari",
+                publisher: "ادارہ العلم نوشہرہ کینٹ",
+                category: "Islamic Books",
+                price: 4200,
+                oldPrice: 4800,
+                rating: 5.0,
+                binding: "Deluxe Hardcover",
+                pages: "1920 Pages",
+                language: "Arabic / Urdu",
+                inStock: true,
+                theme: "maroon",
+                customImage: "",
+                description: "Most authentic compilation of Prophetic traditions with clear indexing and scholarly layout.",
+                toc: ["Revelation & Faith", "Knowledge & Prayer", "Zakah, Fasting & Hajj"]
+            },
+            {
+                id: "bk-5",
+                title: "Sahih Muslim Complete (صحیح المسلم)",
+                urduTitle: "صحیح المسلم شریف — مکمل جلد",
+                author: "Imam Muslim ibn al-Hajjaj",
+                publisher: "ادارہ العلم نوشہرہ کینٹ",
+                category: "Islamic Books",
+                price: 3800,
+                oldPrice: 4350,
+                rating: 4.9,
+                binding: "Deluxe Hardcover",
+                pages: "1640 Pages",
+                language: "Arabic / Urdu",
+                inStock: true,
+                theme: "navy",
+                customImage: "",
+                description: "Renowned Hadith collection organized thematically with high chains of narration.",
+                toc: ["Book of Faith", "Purification & Salat", "Virtues & Remembrance"]
+            },
+            {
+                id: "bk-6",
+                title: "Ar-Raheeq Al-Makhtum (الرحیق المختوم)",
+                urduTitle: "الرحیق المختوم — سیرت النبی ﷺ",
+                author: "Safi-ur-Rahman Mubarakpuri",
+                publisher: "ادارہ العلم نوشہرہ کینٹ",
+                category: "Islamic Books",
+                price: 1350,
+                oldPrice: 1600,
+                rating: 5.0,
+                binding: "Hardcover",
+                pages: "620 Pages",
+                language: "Urdu / English",
+                inStock: true,
+                theme: "emerald",
+                customImage: "",
+                description: "Award-winning biography of Prophet Muhammad ﷺ covering pre-Islamic Arabia through Madinah.",
+                toc: ["Arabia Before Islam", "Makkan Period", "Madinan State & Treaties"]
+            },
+            {
+                id: "bk-7",
+                title: "Hisnul Muslim (حصن المسلم — دعائیں)",
+                urduTitle: "حصن المسلم — مسنون اذکار و دعائیں",
+                author: "Sa'id bin Ali bin Wahf Al-Qahtani",
+                publisher: "ادارہ العلم نوشہرہ کینٹ",
+                category: "Islamic Books",
+                price: 480,
+                oldPrice: 600,
+                rating: 4.9,
+                binding: "Pocket Hardcover",
+                pages: "260 Pages",
+                language: "Arabic / Urdu",
+                inStock: true,
+                theme: "teal",
+                customImage: "",
+                description: "Daily fortress of supplications from Quran and Sunnah for morning, evening, travel, and home.",
+                toc: ["Morning & Evening Adhkar", "Travel & Protection Duas", "Prayer & Distress Duas"]
+            },
+            {
+                id: "bk-8",
+                title: "Tafseer Ibn Kathir Set (تفسیر ابن کثیر)",
+                urduTitle: "تفسیر ابن کثیر — مکمل سیٹ",
+                author: "Hafiz Ibn Kathir",
+                publisher: "ادارہ العلم نوشہرہ کینٹ",
+                category: "Islamic Books",
+                price: 4950,
+                oldPrice: 5700,
+                rating: 5.0,
+                binding: "Hardcover Set",
+                pages: "2450 Pages",
+                language: "Urdu",
+                inStock: true,
+                theme: "amber",
+                customImage: "",
+                description: "Classical Quranic commentary explaining verses through Quran, authentic Hadith, and companions' reports.",
+                toc: ["Al-Fatihah & Al-Baqarah", "Surah Al-Kahf & Maryam", "Juz Amma Commentary"]
+            },
+            {
+                id: "bk-9",
+                title: "Bahar-e-Shariat Complete (بہار شریعت)",
+                urduTitle: "بہار شریعت — مکمل فقہی انسائیکلوپیڈیا",
+                author: "Mufti Amjad Ali Aazmi",
+                publisher: "ادارہ العلم نوشہرہ کینٹ",
+                category: "Islamic Books",
+                price: 3600,
+                oldPrice: 4100,
+                rating: 4.9,
+                binding: "Hardcover Set",
+                pages: "1780 Pages",
+                language: "Urdu",
+                inStock: true,
+                theme: "emerald",
+                customImage: "",
+                description: "Comprehensive reference on Islamic jurisprudence covering worship, transactions, family, and daily rulings.",
+                toc: ["Wudu, Ghusl & Salah", "Zakah, Sawm & Hajj", "Transactions & Family Rulings"]
+            },
+            {
+                id: "bk-10",
+                title: "Talimul Haq / Masnoon Namaz (تعلیم الحق)",
+                urduTitle: "تعلیم الحق — مکمل نماز و ضروری مسائل",
+                author: "Mufti Muhammad Shafi",
+                publisher: "ادارہ العلم نوشہرہ کینٹ",
+                category: "Islamic Books",
+                price: 550,
+                oldPrice: 680,
+                rating: 4.9,
+                binding: "Hardcover",
+                pages: "288 Pages",
+                language: "Urdu",
+                inStock: true,
+                theme: "maroon",
+                customImage: "",
+                description: "Clear guide to performing Salah accurately alongside essential everyday rulings for learners.",
+                toc: ["Conditions of Prayer", "Step-by-Step Salah", "Common Mistakes & Remedies"]
+            },
+
+            // Quran-e-Pak (10 items)
+            {
+                id: "qrn-1",
+                title: "قرآن پاک — 15 سطری Tajweedi Edition",
+                urduTitle: "قرآن پاک — 15 سطری تجویدی ایڈیشن",
+                author: "ادارہ العلم نوشہرہ کینٹ",
+                publisher: "ادارہ العلم نوشہرہ کینٹ",
+                category: "Quran-e-Pak",
+                price: 1450,
+                oldPrice: 1750,
+                rating: 5.0,
+                binding: "Hardcover",
+                pages: "610 Pages • 15 Lines",
+                language: "Arabic (Tajweed Color)",
+                inStock: true,
+                theme: "emerald",
+                customImage: buildRealisticItemVisual({ title: "Quran-e-Pak 15 Line", urduTitle: "قرآن پاک 15 سطری", subtitle: "Tajweed Color Script", badge: "QURAN-E-PAK", variant: "emeraldGold" }),
+                description: "Standard 15-line Indo-Pak script Quran-e-Pak with color-coded tajweed rules for easy recitation.",
+                toc: ["15 Lines Per Page", "Color-Coded Tajweed", "Clear Arabic Script"]
+            },
+            {
+                id: "qrn-2",
+                title: "قرآن پاک — اردو ترجمہ و تفسیر (Hardcover)",
+                urduTitle: "قرآن پاک — آسان اردو ترجمہ کے ساتھ",
+                author: "ادارہ العلم نوشہرہ کینٹ",
+                publisher: "ادارہ العلم نوشہرہ کینٹ",
+                category: "Quran-e-Pak",
+                price: 1850,
+                oldPrice: 2200,
+                rating: 5.0,
+                binding: "Hardcover",
+                pages: "860 Pages",
+                language: "Arabic / Urdu Translation",
+                inStock: true,
+                theme: "navy",
+                customImage: "",
+                description: "Clear Arabic text paired with fluent, easy-to-understand Urdu translation for daily tadabbur.",
+                toc: ["Arabic Text + Urdu Translation", "Surah Introductions", "Readable Font"]
+            },
+            {
+                id: "qrn-3",
+                title: "قرآن پاک — رحلی سائز (Rehli Size)",
+                urduTitle: "قرآن پاک — رحلی سائز بڑی طباعت",
+                author: "ادارہ العلم نوشہرہ کینٹ",
+                publisher: "ادارہ العلم نوشہرہ کینٹ",
+                category: "Quran-e-Pak",
+                price: 2150,
+                oldPrice: 2500,
+                rating: 4.9,
+                binding: "Hardcover",
+                pages: "612 Pages • Rehli Size",
+                language: "Arabic",
+                inStock: true,
+                theme: "amber",
+                customImage: "",
+                description: "Large Rehli size Quran-e-Pak designed for comfortable reading at home or on a rehal.",
+                toc: ["Large Rehli Format", "Eye-Friendly Spacing", "Durable Binding"]
+            },
+            {
+                id: "qrn-4",
+                title: "قرآن پاک — جیبی سائز (Pocket Size)",
+                urduTitle: "قرآن پاک — جیبی سائز سفر کے لیے",
+                author: "ادارہ العلم نوشہرہ کینٹ",
+                publisher: "ادارہ العلم نوشہرہ کینٹ",
+                category: "Quran-e-Pak",
+                price: 750,
+                oldPrice: 920,
+                rating: 4.9,
+                binding: "Zipper / Hardcover",
+                pages: "604 Pages • Pocket",
+                language: "Arabic",
+                inStock: true,
+                theme: "maroon",
+                customImage: "",
+                description: "Compact pocket Quran-e-Pak convenient to carry while traveling or commuting.",
+                toc: ["Pocket Size", "Lightweight", "Complete 30 Paras"]
+            },
+            {
+                id: "qrn-5",
+                title: "قرآن پاک — 16 سطری حفظ ایڈیشن",
+                urduTitle: "قرآن پاک — 16 سطری حفاظ کے لیے",
+                author: "ادارہ العلم نوشہرہ کینٹ",
+                publisher: "ادارہ العلم نوشہرہ کینٹ",
+                category: "Quran-e-Pak",
+                price: 1550,
+                oldPrice: 1850,
+                rating: 5.0,
+                binding: "Hardcover",
+                pages: "548 Pages • 16 Lines",
+                language: "Arabic (Hifz 16-Line)",
+                inStock: true,
+                theme: "emerald",
+                customImage: "",
+                description: "Traditional 16-line page layout favored by huffaz and madaris students for memorization.",
+                toc: ["16-Line Hifz Layout", "Consistent Page Endings", "Strong Spine"]
+            },
+            {
+                id: "qrn-6",
+                title: "قرآن پاک — لفظ بہ لفظ اردو ترجمہ",
+                urduTitle: "قرآن پاک — لفظ بہ لفظ اردو ترجمہ",
+                author: "ادارہ العلم نوشہرہ کینٹ",
+                publisher: "ادارہ العلم نوشہرہ کینٹ",
+                category: "Quran-e-Pak",
+                price: 2350,
+                oldPrice: 2750,
+                rating: 5.0,
+                binding: "Hardcover",
+                pages: "920 Pages",
+                language: "Arabic / Word-by-Word Urdu",
+                inStock: true,
+                theme: "teal",
+                customImage: "",
+                description: "Word-for-word Urdu translation aligned beneath Arabic words to build Quranic vocabulary.",
+                toc: ["Word-by-Word Urdu Meaning", "Full Translation Column", "Study Friendly"]
+            },
+            {
+                id: "qrn-7",
+                title: "قرآن پاک — زپ والا (Zipper Cover)",
+                urduTitle: "قرآن پاک — زپ کور ایڈیشن",
+                author: "ادارہ العلم نوشہرہ کینٹ",
+                publisher: "ادارہ العلم نوشہرہ کینٹ",
+                category: "Quran-e-Pak",
+                price: 1690,
+                oldPrice: 1990,
+                rating: 4.9,
+                binding: "Zippered Cover",
+                pages: "610 Pages",
+                language: "Arabic",
+                inStock: true,
+                theme: "navy",
+                customImage: "",
+                description: "Protective zippered cover keeping pages clean and safe from dust during travel.",
+                toc: ["Full Zip Closure", "Dust Protection", "Clear Print"]
+            },
+            {
+                id: "qrn-8",
+                title: "قرآن پاک — رنگین صفحات (Color Pages)",
+                urduTitle: "قرآن پاک — رنگین صفحات ایڈیشن",
+                author: "ادارہ العلم نوشہرہ کینٹ",
+                publisher: "ادارہ العلم نوشہرہ کینٹ",
+                category: "Quran-e-Pak",
+                price: 1950,
+                oldPrice: 2300,
+                rating: 4.9,
+                binding: "Hardcover",
+                pages: "610 Pages • Color Border",
+                language: "Arabic",
+                inStock: true,
+                theme: "amber",
+                customImage: "",
+                description: "Ornamental color-bordered pages enhancing visual clarity and presentation.",
+                toc: ["Decorative Page Borders", "Crisp Arabic Font", "Gift Worthy"]
+            },
+            {
+                id: "qrn-9",
+                title: "قرآن پاک — پارہ وار سیٹ (30 Paras Box)",
+                urduTitle: "قرآن پاک — 30 پارے مکمل سیٹ",
+                author: "ادارہ العلم نوشہرہ کینٹ",
+                publisher: "ادارہ العلم نوشہرہ کینٹ",
+                category: "Quran-e-Pak",
+                price: 2650,
+                oldPrice: 3100,
+                rating: 5.0,
+                binding: "30 Individual Paras in Box",
+                pages: "30 Paras Complete",
+                language: "Arabic",
+                inStock: true,
+                theme: "emerald",
+                customImage: "",
+                description: "All 30 individual paras in a storage box so family members can read together or start hifz.",
+                toc: ["30 Separate Paras", "Storage Box Included", "Easy to Hold"]
+            },
+            {
+                id: "qrn-10",
+                title: "قرآن پاک — نورانی / کشمیری رسم الخط",
+                urduTitle: "قرآن پاک — کشمیری رسم الخط ایڈیشن",
+                author: "ادارہ العلم نوشہرہ کینٹ",
+                publisher: "ادارہ العلم نوشہرہ کینٹ",
+                category: "Quran-e-Pak",
+                price: 1750,
+                oldPrice: 2050,
+                rating: 4.9,
+                binding: "Hardcover",
+                pages: "608 Pages",
+                language: "Arabic (Kashmiri Script)",
+                inStock: true,
+                theme: "maroon",
+                customImage: "",
+                description: "Distinctive calligraphic script valued by regular reciters for its familiarity and clarity.",
+                toc: ["Classic Script", "Balanced Line Spacing", "Hardbound"]
+            },
+
+            // Fancy Quran-e-Pak (10 items)
+            {
+                id: "fqrn-1",
+                title: "فینسی قرآن پاک — مخملی گولڈ ایڈیشن",
+                urduTitle: "فینسی قرآن پاک — مخملی گولڈ ایڈیشن",
+                author: "ادارہ العلم نوشہرہ کینٹ",
+                publisher: "ادارہ العلم نوشہرہ کینٹ",
+                category: "Fancy Quran-e-Pak",
+                price: 3450,
+                oldPrice: 4100,
+                rating: 5.0,
+                binding: "Velvet & Gold Foil",
+                pages: "610 Pages • Gift Box",
+                language: "Arabic (Gold Edge)",
+                inStock: true,
+                theme: "maroon",
+                customImage: buildRealisticItemVisual({ title: "Fancy Velvet Quran", urduTitle: "فینسی مخملی قرآن پاک", subtitle: "Gold Foil Gift Edition", badge: "FANCY QURAN", variant: "maroonVelvet" }),
+                description: "Luxurious velvet-bound Fancy Quran-e-Pak with gold foil accents, crafted for Nikah, wedding, and special gifts.",
+                toc: ["Soft Velvet Cover", "Gold Foil Detailing", "Presentation Gift Box"]
+            },
+            {
+                id: "fqrn-2",
+                title: "فینسی قرآن پاک — کرسٹل و پرل ڈیزائن",
+                urduTitle: "فینسی قرآن پاک — کرسٹل و پرل ڈیزائن",
+                author: "ادارہ العلم نوشہرہ کینٹ",
+                publisher: "ادارہ العلم نوشہرہ کینٹ",
+                category: "Fancy Quran-e-Pak",
+                price: 3850,
+                oldPrice: 4500,
+                rating: 5.0,
+                binding: "Pearl & Crystal Accent",
+                pages: "610 Pages • Gift Box",
+                language: "Arabic",
+                inStock: true,
+                theme: "amber",
+                customImage: buildRealisticItemVisual({ title: "Pearl Fancy Quran", urduTitle: "فینسی پرل قرآن پاک", subtitle: "Bridal & Nikah Gift", badge: "BRIDAL EDITION", variant: "pearlIvory" }),
+                description: "Elegant pearl-accented Fancy Quran-e-Pak presented in a matching box for bridal and festive gifting.",
+                toc: ["Pearl & Trim Embellishment", "Matching Gift Box", "Special Occasion Edition"]
+            },
+            {
+                id: "fqrn-3",
+                title: "فینسی قرآن پاک — رائل ایمرالڈ و گولڈ",
+                urduTitle: "فینسی قرآن پاک — ایمرالڈ و گولڈ",
+                author: "ادارہ العلم نوشہرہ کینٹ",
+                publisher: "ادارہ العلم نوشہرہ کینٹ",
+                category: "Fancy Quran-e-Pak",
+                price: 3250,
+                oldPrice: 3800,
+                rating: 5.0,
+                binding: "Emerald Velvet + Gold",
+                pages: "610 Pages • Gift Box",
+                language: "Arabic",
+                inStock: true,
+                theme: "emerald",
+                customImage: "",
+                description: "Deep emerald finish paired with gold embossing for a refined, timeless presentation.",
+                toc: ["Emerald & Gold Styling", "Protective Box", "Clear Recitation Text"]
+            },
+            {
+                id: "fqrn-4",
+                title: "فینسی قرآن پاک — باکس مع رحل سیٹ",
+                urduTitle: "فینسی قرآن پاک — باکس مع رحل سیٹ",
+                author: "ادارہ العلم نوشہرہ کینٹ",
+                publisher: "ادارہ العلم نوشہرہ کینٹ",
+                category: "Fancy Quran-e-Pak",
+                price: 4250,
+                oldPrice: 4950,
+                rating: 5.0,
+                binding: "Quran + Wooden/Acrylic Rehal",
+                pages: "Complete Gift Set",
+                language: "Arabic",
+                inStock: true,
+                theme: "amber",
+                customImage: "",
+                description: "Complete gift set pairing a decorative Quran-e-Pak with a matching reading stand (rehal) in one box.",
+                toc: ["Decorative Quran-e-Pak", "Matching Reading Rehal", "Ready-to-Gift Box"]
+            },
+            {
+                id: "fqrn-5",
+                title: "فینسی قرآن پاک — سلور و نیوی ایڈیشن",
+                urduTitle: "فینسی قرآن پاک — نیوی و سلور ایڈیشن",
+                author: "ادارہ العلم نوشہرہ کینٹ",
+                publisher: "ادارہ العلم نوشہرہ کینٹ",
+                category: "Fancy Quran-e-Pak",
+                price: 3150,
+                oldPrice: 3700,
+                rating: 4.9,
+                binding: "Navy Textured + Silver Foil",
+                pages: "610 Pages • Gift Box",
+                language: "Arabic",
+                inStock: true,
+                theme: "navy",
+                customImage: "",
+                description: "Sophisticated navy cover with silver foil motifs suited for formal gifts and home display.",
+                toc: ["Navy & Silver Motif", "Gift Box Included", "Clear Script"]
+            },
+            {
+                id: "fqrn-6",
+                title: "فینسی قرآن پاک — روز گولڈ ایڈیشن",
+                urduTitle: "فینسی قرآن پاک — روز گولڈ ایڈیشن",
+                author: "ادارہ العلم نوشہرہ کینٹ",
+                publisher: "ادارہ العلم نوشہرہ کینٹ",
+                category: "Fancy Quran-e-Pak",
+                price: 3550,
+                oldPrice: 4150,
+                rating: 4.9,
+                binding: "Rose Gold Accent Cover",
+                pages: "610 Pages • Gift Box",
+                language: "Arabic",
+                inStock: true,
+                theme: "maroon",
+                customImage: "",
+                description: "Warm rose-gold detailing with clean interior pages for weddings, milestones, and gifts.",
+                toc: ["Rose Gold Trim", "Neat Gift Packaging", "Easy-to-Read Pages"]
+            },
+            {
+                id: "fqrn-7",
+                title: "فینسی قرآن پاک — منی گفٹ ایڈیشن",
+                urduTitle: "فینسی قرآن پاک — منی گفٹ سائز",
+                author: "ادارہ العلم نوشہرہ کینٹ",
+                publisher: "ادارہ العلم نوشہرہ کینٹ",
+                category: "Fancy Quran-e-Pak",
+                price: 1890,
+                oldPrice: 2250,
+                rating: 4.9,
+                binding: "Mini Fancy Box",
+                pages: "604 Pages • Mini Size",
+                language: "Arabic",
+                inStock: true,
+                theme: "teal",
+                customImage: "",
+                description: "Compact fancy edition in a neat box, ideal for return gifts, favors, and personal keepsakes.",
+                toc: ["Compact Gift Size", "Decorative Box", "Complete Text"]
+            },
+            {
+                id: "fqrn-8",
+                title: "فینسی قرآن پاک — مخملی مہرون سیٹ",
+                urduTitle: "فینسی قرآن پاک — مخملی مہرون سیٹ",
+                author: "ادارہ العلم نوشہرہ کینٹ",
+                publisher: "ادارہ العلم نوشہرہ کینٹ",
+                category: "Fancy Quran-e-Pak",
+                price: 3400,
+                oldPrice: 3950,
+                rating: 5.0,
+                binding: "Maroon Velvet + Gold Emboss",
+                pages: "610 Pages • Gift Box",
+                language: "Arabic",
+                inStock: true,
+                theme: "maroon",
+                customImage: "",
+                description: "Classic maroon velvet finish with gold embossing for traditional family and wedding gifts.",
+                toc: ["Maroon Velvet Binding", "Gold Embossed Frame", "Gift Box"]
+            },
+            {
+                id: "fqrn-9",
+                title: "فینسی قرآن پاک — آئیوری و گولڈ ایڈیشن",
+                urduTitle: "فینسی قرآن پاک — آئیوری و گولڈ",
+                author: "ادارہ العلم نوشہرہ کینٹ",
+                publisher: "ادارہ العلم نوشہرہ کینٹ",
+                category: "Fancy Quran-e-Pak",
+                price: 3300,
+                oldPrice: 3850,
+                rating: 4.9,
+                binding: "Ivory & Gold Hardcover",
+                pages: "610 Pages • Gift Box",
+                language: "Arabic",
+                inStock: true,
+                theme: "amber",
+                customImage: "",
+                description: "Clean ivory tone accented with gold borders for an understated, graceful look.",
+                toc: ["Ivory & Gold Finish", "Protective Box", "Crisp Print"]
+            },
+            {
+                id: "fqrn-10",
+                title: "فینسی قرآن پاک — نیکلس و گفٹ باکس سیٹ",
+                urduTitle: "فینسی قرآن پاک — اسپیشل گفٹ باکس",
+                author: "ادارہ العلم نوشہرہ کینٹ",
+                publisher: "ادارہ العلم نوشہرہ کینٹ",
+                category: "Fancy Quran-e-Pak",
+                price: 4450,
+                oldPrice: 5200,
+                rating: 5.0,
+                binding: "Special Presentation Box",
+                pages: "610 Pages • Gift Box",
+                language: "Arabic",
+                inStock: true,
+                theme: "emerald",
+                customImage: "",
+                description: "Special occasion presentation box curated for Nikah and family celebrations.",
+                toc: ["Presentation Box", "Decorative Quran Cover", "Thoughtful Gift Choice"]
+            },
+
+            // Jaynamaz (10 items)
+            {
+                id: "jyn-1",
+                title: "جائے نماز — مخملی سافٹ (Velvet Jaynamaz)",
+                urduTitle: "جائے نماز — نرم مخملی جائے نماز",
+                author: "ادارہ العلم نوشہرہ کینٹ",
+                publisher: "ادارہ العلم نوشہرہ کینٹ",
+                category: "Jaynamaz",
+                price: 1350,
+                oldPrice: 1650,
+                rating: 5.0,
+                binding: "Soft Velvet Prayer Mat",
+                pages: "110 x 70 cm • Fringe",
+                language: "Prayer Mat",
+                inStock: true,
+                theme: "emerald",
+                customImage: buildRealisticItemVisual({ title: "Velvet Jaynamaz", urduTitle: "مخملی جائے نماز", subtitle: "Soft Cushioned Prayer Mat", badge: "JAYNAMAZ", variant: "emeraldGold" }),
+                description: "Plush, soft-touch velvet Jaynamaz with decorative fringe for comfortable daily Salah at home or masjid.",
+                toc: ["Soft Velvet Surface", "Comfortable Thickness", "Decorative Fringe"]
+            },
+            {
+                id: "jyn-2",
+                title: "جائے نماز — فوم کشن (Padded Foam Jaynamaz)",
+                urduTitle: "جائے نماز — فوم کشن آرام دہ",
+                author: "ادارہ العلم نوشہرہ کینٹ",
+                publisher: "ادارہ العلم نوشہرہ کینٹ",
+                category: "Jaynamaz",
+                price: 1850,
+                oldPrice: 2200,
+                rating: 5.0,
+                binding: "Cushioned Foam Prayer Mat",
+                pages: "115 x 70 cm • Extra Cushion",
+                language: "Prayer Mat",
+                inStock: true,
+                theme: "navy",
+                customImage: "",
+                description: "Extra-cushioned foam Jaynamaz offering gentle knee and joint support during long prayers and Taraweeh.",
+                toc: ["Soft Foam Cushioning", "Knee & Joint Comfort", "Non-Slip Backing"]
+            },
+            {
+                id: "jyn-3",
+                title: "جائے نماز — سفری پاکٹ (Pocket Travel Jaynamaz)",
+                urduTitle: "جائے نماز — سفری پاکٹ سائز",
+                author: "ادارہ العلم نوشہرہ کینٹ",
+                publisher: "ادارہ العلم نوشہرہ کینٹ",
+                category: "Jaynamaz",
+                price: 650,
+                oldPrice: 820,
+                rating: 4.9,
+                binding: "Foldable Pouch Prayer Mat",
+                pages: "100 x 60 cm • Pouch",
+                language: "Travel Prayer Mat",
+                inStock: true,
+                theme: "teal",
+                customImage: "",
+                description: "Lightweight foldable Jaynamaz with a compact carrying pouch for travel, office, and outings.",
+                toc: ["Folds Into Pocket Pouch", "Lightweight Fabric", "Travel Ready"]
+            },
+            {
+                id: "jyn-4",
+                title: "جائے نماز — برائیڈل و گفٹ باکس",
+                urduTitle: "جائے نماز — برائیڈل گفٹ باکس",
+                author: "ادارہ العلم نوشہرہ کینٹ",
+                publisher: "ادارہ العلم نوشہرہ کینٹ",
+                category: "Jaynamaz",
+                price: 2450,
+                oldPrice: 2900,
+                rating: 5.0,
+                binding: "Gift Boxed Prayer Mat",
+                pages: "115 x 72 cm • Gift Box",
+                language: "Bridal / Gift Jaynamaz",
+                inStock: true,
+                theme: "maroon",
+                customImage: "",
+                description: "Ornate gift-boxed Jaynamaz styled for weddings, Nikah gifts, and festive occasions.",
+                toc: ["Gift Box Packaging", "Detailed Border Motif", "Soft Feel"]
+            },
+            {
+                id: "jyn-5",
+                title: "جائے نماز — ترکی ڈیزائن (Turkish Style)",
+                urduTitle: "جائے نماز — ترکی ڈیزائن",
+                author: "ادارہ العلم نوشہرہ کینٹ",
+                publisher: "ادارہ العلم نوشہرہ کینٹ",
+                category: "Jaynamaz",
+                price: 1650,
+                oldPrice: 1980,
+                rating: 4.9,
+                binding: "Woven / Velvet Pattern",
+                pages: "110 x 70 cm",
+                language: "Prayer Mat",
+                inStock: true,
+                theme: "amber",
+                customImage: "",
+                description: "Classic arch and geometric pattern inspired by traditional prayer rug artistry.",
+                toc: ["Arch & Geometric Pattern", "Rich Color Palette", "Durable Weave"]
+            },
+            {
+                id: "jyn-6",
+                title: "جائے نماز — بچوں کے لیے (Kids Jaynamaz)",
+                urduTitle: "جائے نماز — بچوں کے لیے رنگین",
+                author: "ادارہ العلم نوشہرہ کینٹ",
+                publisher: "ادارہ العلم نوشہرہ کینٹ",
+                category: "Jaynamaz",
+                price: 890,
+                oldPrice: 1100,
+                rating: 4.9,
+                binding: "Kid-Friendly Size",
+                pages: "90 x 55 cm • Soft",
+                language: "Kids Prayer Mat",
+                inStock: true,
+                theme: "teal",
+                customImage: "",
+                description: "Sized and styled for children to encourage regular prayer habits at home.",
+                toc: ["Child-Friendly Dimensions", "Soft & Light", "Easy to Fold"]
+            },
+            {
+                id: "jyn-7",
+                title: "جائے نماز — چنل / جیکارڈ فیبرک",
+                urduTitle: "جائے نماز — جیکارڈ فیبرک",
+                author: "ادارہ العلم نوشہرہ کینٹ",
+                publisher: "ادارہ العلم نوشہرہ کینٹ",
+                category: "Jaynamaz",
+                price: 1490,
+                oldPrice: 1790,
+                rating: 4.8,
+                binding: "Jacquard Weave Mat",
+                pages: "110 x 70 cm",
+                language: "Prayer Mat",
+                inStock: true,
+                theme: "navy",
+                customImage: "",
+                description: "Textured jacquard weave Jaynamaz offering everyday durability and neat drape.",
+                toc: ["Textured Weave", "Everyday Durability", "Neat Fringe"]
+            },
+            {
+                id: "jyn-8",
+                title: "جائے نماز — مہرون و گولڈ (Maroon & Gold)",
+                urduTitle: "جائے نماز — مہرون و گولڈ",
+                author: "ادارہ العلم نوشہرہ کینٹ",
+                publisher: "ادارہ العلم نوشہرہ کینٹ",
+                category: "Jaynamaz",
+                price: 1550,
+                oldPrice: 1850,
+                rating: 4.9,
+                binding: "Velvet Prayer Mat",
+                pages: "110 x 70 cm",
+                language: "Prayer Mat",
+                inStock: true,
+                theme: "maroon",
+                customImage: "",
+                description: "Rich maroon and gold prayer mat combining warm traditional colors with soft comfort.",
+                toc: ["Maroon & Gold Palette", "Soft Pile", "Generous Size"]
+            },
+            {
+                id: "jyn-9",
+                title: "جائے نماز — واٹر پروف بیکنگ",
+                urduTitle: "جائے نماز — مضبوط بیکنگ",
+                author: "ادارہ العلم نوشہرہ کینٹ",
+                publisher: "ادارہ العلم نوشہرہ کینٹ",
+                category: "Jaynamaz",
+                price: 1590,
+                oldPrice: 1900,
+                rating: 4.9,
+                binding: "Backed Prayer Mat",
+                pages: "112 x 70 cm",
+                language: "Prayer Mat",
+                inStock: true,
+                theme: "emerald",
+                customImage: "",
+                description: "Reinforced backing helps prevent slipping on smooth tiles and marble floors.",
+                toc: ["Steady Floor Grip", "Comfortable Top", "Easy Care"]
+            },
+            {
+                id: "jyn-10",
+                title: "جائے نماز — جوڑا گفٹ سیٹ (Couple Jaynamaz Set)",
+                urduTitle: "جائے نماز — جوڑا گفٹ سیٹ",
+                author: "ادارہ العلم نوشہرہ کینٹ",
+                publisher: "ادارہ العلم نوشہرہ کینٹ",
+                category: "Jaynamaz",
+                price: 2890,
+                oldPrice: 3400,
+                rating: 5.0,
+                binding: "2 Prayer Mats in Gift Box",
+                pages: "Couple Gift Set",
+                language: "2-Piece Jaynamaz Set",
+                inStock: true,
+                theme: "amber",
+                customImage: "",
+                description: "Matched pair of two prayer mats presented in a box for newlyweds, anniversaries, and family gifts.",
+                toc: ["2 Coordinated Jaynamaz", "Gift Box Included", "Ideal Wedding Gift"]
+            },
+
+            // Attar & Fragrance (10 items)
+            {
+                id: "atr-1",
+                title: "عطر — عود العود (Oud Al-Oud Attar)",
+                urduTitle: "عطر — عود العود (خالص خوشبو)",
+                author: "ادارہ العلم نوشہرہ کینٹ",
+                publisher: "ادارہ العلم نوشہرہ کینٹ",
+                category: "Attar & Fragrance",
+                price: 850,
+                oldPrice: 1050,
+                rating: 5.0,
+                binding: "Roll-On Bottle • 6ml",
+                pages: "Woody & Warm",
+                language: "Attar Oil",
+                inStock: true,
+                theme: "amber",
+                customImage: buildRealisticItemVisual({ title: "Oud Al-Oud Attar", urduTitle: "عطر عود العود", subtitle: "Rich Woody Fragrance", badge: "ATTAR OIL", variant: "attarAmber" }),
+                description: "Deep, warm oud attar oil with a lasting woody aroma suited for Jummah, gatherings, and evening wear.",
+                toc: ["Warm Oud Notes", "6ml Roll-On Bottle", "Alcohol-Free Oil"]
+            },
+            {
+                id: "atr-2",
+                title: "عطر — مشک عنبر (Musk Amber Attar)",
+                urduTitle: "عطر — مشک عنبر (نرم و دلکش)",
+                author: "ادارہ العلم نوشہرہ کینٹ",
+                publisher: "ادارہ العلم نوشہرہ کینٹ",
+                category: "Attar & Fragrance",
+                price: 790,
+                oldPrice: 980,
+                rating: 5.0,
+                binding: "Roll-On Bottle • 6ml",
+                pages: "Soft Musk & Amber",
+                language: "Attar Oil",
+                inStock: true,
+                theme: "emerald",
+                customImage: "",
+                description: "Balanced blend of soft white musk and warm amber for a clean, comforting everyday scent.",
+                toc: ["Musk & Amber Blend", "6ml Roll-On", "Daily Wear"]
+            },
+            {
+                id: "atr-3",
+                title: "عطر — گلاب شاہی (Shahi Rose Attar)",
+                urduTitle: "عطر — گلاب شاہی (تازہ گلاب)",
+                author: "ادارہ العلم نوشہرہ کینٹ",
+                publisher: "ادارہ العلم نوشہرہ کینٹ",
+                category: "Attar & Fragrance",
+                price: 750,
+                oldPrice: 920,
+                rating: 4.9,
+                binding: "Roll-On Bottle • 6ml",
+                pages: "Classic Floral Rose",
+                language: "Attar Oil",
+                inStock: true,
+                theme: "maroon",
+                customImage: "",
+                description: "Traditional rose attar offering a gentle, uplifting floral fragrance.",
+                toc: ["Classic Rose Aroma", "6ml Roll-On", "Gentle & Refreshing"]
+            },
+            {
+                id: "atr-4",
+                title: "عطر — جنت الفردوس (Jannat-ul-Firdaus)",
+                urduTitle: "عطر — جنت الفردوس کلاسک",
+                author: "ادارہ العلم نوشہرہ کینٹ",
+                publisher: "ادارہ العلم نوشہرہ کینٹ",
+                category: "Attar & Fragrance",
+                price: 890,
+                oldPrice: 1100,
+                rating: 5.0,
+                binding: "Roll-On Bottle • 6ml",
+                pages: "Herbal & Floral Classic",
+                language: "Attar Oil",
+                inStock: true,
+                theme: "emerald",
+                customImage: "",
+                description: "Time-honored fragrance blending subtle herbs, florals, and warm base notes.",
+                toc: ["Classic Heritage Blend", "6ml Roll-On", "Balanced Trail"]
+            },
+            {
+                id: "atr-5",
+                title: "عطر — وائٹ مسک (White Musk Attar)",
+                urduTitle: "عطر — وائٹ مسک (صاف و تازہ)",
+                author: "ادارہ العلم نوشہرہ کینٹ",
+                publisher: "ادارہ العلم نوشہرہ کینٹ",
+                category: "Attar & Fragrance",
+                price: 780,
+                oldPrice: 950,
+                rating: 4.9,
+                binding: "Roll-On Bottle • 6ml",
+                pages: "Clean Powdery Musk",
+                language: "Attar Oil",
+                inStock: true,
+                theme: "teal",
+                customImage: "",
+                description: "Crisp, clean white musk attar ideal after bathing or prayer for a fresh finish.",
+                toc: ["Clean Musk Scent", "6ml Roll-On", "Light & Fresh"]
+            },
+            {
+                id: "atr-6",
+                title: "عطر — صندل وڈ (Sandalwood Attar)",
+                urduTitle: "عطر — صندل وڈ (پرسکون خوشبو)",
+                author: "ادارہ العلم نوشہرہ کینٹ",
+                publisher: "ادارہ العلم نوشہرہ کینٹ",
+                category: "Attar & Fragrance",
+                price: 920,
+                oldPrice: 1150,
+                rating: 4.9,
+                binding: "Roll-On Bottle • 6ml",
+                pages: "Creamy Sandalwood",
+                language: "Attar Oil",
+                inStock: true,
+                theme: "amber",
+                customImage: "",
+                description: "Smooth, creamy sandalwood attar known for its calm, grounding character.",
+                toc: ["Creamy Sandalwood", "6ml Roll-On", "Calm & Warm"]
+            },
+            {
+                id: "atr-7",
+                title: "عطر — بخور و عود (Bakhoor Oud Attar)",
+                urduTitle: "عطر — بخور و عود اسپیشل",
+                author: "ادارہ العلم نوشہرہ کینٹ",
+                publisher: "ادارہ العلم نوشہرہ کینٹ",
+                category: "Attar & Fragrance",
+                price: 950,
+                oldPrice: 1180,
+                rating: 5.0,
+                binding: "Roll-On Bottle • 6ml",
+                pages: "Spiced Resin & Oud",
+                language: "Attar Oil",
+                inStock: true,
+                theme: "navy",
+                customImage: "",
+                description: "Rich bakhoor-inspired attar combining resinous warmth with subtle spice.",
+                toc: ["Resinous Oud & Spice", "6ml Roll-On", "Evening & Jummah"]
+            },
+            {
+                id: "atr-8",
+                title: "عطر — موتیہ / جیسمین (Jasmine Attar)",
+                urduTitle: "عطر — موتیہ (تازہ پھولوں کی خوشبو)",
+                author: "ادارہ العلم نوشہرہ کینٹ",
+                publisher: "ادارہ العلم نوشہرہ کینٹ",
+                category: "Attar & Fragrance",
+                price: 740,
+                oldPrice: 900,
+                rating: 4.8,
+                binding: "Roll-On Bottle • 6ml",
+                pages: "Sweet Jasmine Blossom",
+                language: "Attar Oil",
+                inStock: true,
+                theme: "teal",
+                customImage: "",
+                description: "Sweet, fragrant jasmine blossom oil bringing a classic floral touch.",
+                toc: ["Sweet Jasmine Notes", "6ml Roll-On", "Floral Attar"]
+            },
+            {
+                id: "atr-9",
+                title: "عطر — گفٹ باکس 4 پیس سیٹ (4-Attar Gift Box)",
+                urduTitle: "عطر — 4 خوشبوؤں کا گفٹ باکس",
+                author: "ادارہ العلم نوشہرہ کینٹ",
+                publisher: "ادارہ العلم نوشہرہ کینٹ",
+                category: "Attar & Fragrance",
+                price: 2650,
+                oldPrice: 3150,
+                rating: 5.0,
+                binding: "4 x 6ml Attars in Gift Box",
+                pages: "Assorted Gift Set",
+                language: "4-Piece Attar Set",
+                inStock: true,
+                theme: "amber",
+                customImage: "",
+                description: "Presentation box of four popular attars—great for Eid, Ramadan, birthdays, and guests.",
+                toc: ["4 Assorted Attars", "Gift Presentation Box", "Ready to Gift"]
+            },
+            {
+                id: "atr-10",
+                title: "عطر — پریمیم عود 12ml (12ml Premium Oud)",
+                urduTitle: "عطر — پریمیم عود 12 ملی لیٹر",
+                author: "ادارہ العلم نوشہرہ کینٹ",
+                publisher: "ادارہ العلم نوشہرہ کینٹ",
+                category: "Attar & Fragrance",
+                price: 1550,
+                oldPrice: 1850,
+                rating: 5.0,
+                binding: "Glass / Roll-On • 12ml",
+                pages: "Double Size Bottle",
+                language: "Attar Oil",
+                inStock: true,
+                theme: "maroon",
+                customImage: "",
+                description: "Generous 12ml bottle of rich oud attar for long-lasting regular use.",
+                toc: ["12ml Value Size", "Rich Oud Aroma", "Secure Cap"]
+            },
+
+            // Tasbeeh Counter (10 items)
+            {
+                id: "tsb-1",
+                title: "تسبیح کاؤنٹر — ڈیجیٹل ایل ای ڈی (Digital LED Counter)",
+                urduTitle: "تسبیح کاؤنٹر — ڈیجیٹل ایل ای ڈی",
+                author: "ادارہ العلم نوشہرہ کینٹ",
+                publisher: "ادارہ العلم نوشہرہ کینٹ",
+                category: "Tasbeeh Counter",
+                price: 350,
+                oldPrice: 480,
+                rating: 4.9,
+                binding: "Finger Ring Digital Counter",
+                pages: "5-Digit LCD • Reset Button",
+                language: "Digital Counter",
+                inStock: true,
+                theme: "teal",
+                customImage: buildRealisticItemVisual({ title: "Digital Tasbeeh", urduTitle: "ڈیجیٹل تسبیح کاؤنٹر", subtitle: "5-Digit Finger Counter", badge: "TASBEEH COUNTER", variant: "tasbeehTeal" }),
+                description: "Easy-to-use finger-worn digital tasbeeh counter with clear display, count button, and reset key.",
+                toc: ["5-Digit Display", "Adjustable Finger Strap", "Count & Reset Keys"]
+            },
+            {
+                id: "tsb-2",
+                title: "تسبیح کاؤنٹر — ریچارج ایبل / بیڈ لائٹ",
+                urduTitle: "تسبیح کاؤنٹر — بیک لائٹ ماڈل",
+                author: "ادارہ العلم نوشہرہ کینٹ",
+                publisher: "ادارہ العلم نوشہرہ کینٹ",
+                category: "Tasbeeh Counter",
+                price: 490,
+                oldPrice: 650,
+                rating: 4.9,
+                binding: "Backlit Digital Counter",
+                pages: "Low-Light Screen • Reset",
+                language: "Digital Counter",
+                inStock: true,
+                theme: "navy",
+                customImage: "",
+                description: "Digital counter featuring screen illumination for comfortable dhikr in dim rooms or night prayers.",
+                toc: ["Screen Backlight", "Smooth Click Button", "Reset Control"]
+            },
+            {
+                id: "tsb-3",
+                title: "تسبیح کاؤنٹر — گفٹ پیک 3 عدد (3-Pack Counter)",
+                urduTitle: "تسبیح کاؤنٹر — 3 عدد گفٹ پیک",
+                author: "ادارہ العلم نوشہرہ کینٹ",
+                publisher: "ادارہ العلم نوشہرہ کینٹ",
+                category: "Tasbeeh Counter",
+                price: 950,
+                oldPrice: 1200,
+                rating: 5.0,
+                binding: "Set of 3 Digital Counters",
+                pages: "Assorted Colors",
+                language: "3-Pack Counter",
+                inStock: true,
+                theme: "emerald",
+                customImage: "",
+                description: "Value pack of three digital tasbeeh counters for family members or gifting.",
+                toc: ["3 Digital Counters", "Assorted Colors", "Family Value Pack"]
+            },
+            {
+                id: "tsb-4",
+                title: "تسبیح — 99 دانے لکڑی (99-Bead Wooden Tasbeeh)",
+                urduTitle: "تسبیح — 99 دانے لکڑی کی تسبیح",
+                author: "ادارہ العلم نوشہرہ کینٹ",
+                publisher: "ادارہ العلم نوشہرہ کینٹ",
+                category: "Tasbeeh Counter",
+                price: 550,
+                oldPrice: 700,
+                rating: 4.9,
+                binding: "99 Wooden Beads",
+                pages: "Smooth Turned Wood",
+                language: "Traditional Tasbeeh",
+                inStock: true,
+                theme: "amber",
+                customImage: "",
+                description: "Traditional 99-bead wooden tasbeeh with smooth beads for calm, tactile recitation.",
+                toc: ["99 Smooth Beads", "Traditional Tassel", "Comfortable Grip"]
+            },
+            {
+                id: "tsb-5",
+                title: "تسبیح — 33 دانے کرسٹل / پرل (33-Bead Pearl Tasbeeh)",
+                urduTitle: "تسبیح — 33 دانے پرل تسبیح",
+                author: "ادارہ العلم نوشہرہ کینٹ",
+                publisher: "ادارہ العلم نوشہرہ کینٹ",
+                category: "Tasbeeh Counter",
+                price: 620,
+                oldPrice: 780,
+                rating: 4.9,
+                binding: "33 Pearl-Style Beads",
+                pages: "Post-Salah 33 Count",
+                language: "Tasbeeh",
+                inStock: true,
+                theme: "maroon",
+                customImage: "",
+                description: "Classic 33-bead tasbeeh suited for post-prayer SubhanAllah, Alhamdulillah, and Allahu Akbar.",
+                toc: ["33 Beads", "Lustrous Finish", "Post-Salah Size"]
+            },
+            {
+                id: "tsb-6",
+                title: "تسبیح کاؤنٹر — میٹیلک رنگ (Metallic Finish Counter)",
+                urduTitle: "تسبیح کاؤنٹر — میٹیلک فنش",
+                author: "ادارہ العلم نوشہرہ کینٹ",
+                publisher: "ادارہ العلم نوشہرہ کینٹ",
+                category: "Tasbeeh Counter",
+                price: 450,
+                oldPrice: 600,
+                rating: 4.8,
+                binding: "Metallic Finish Counter",
+                pages: "Digital Tally",
+                language: "Digital Counter",
+                inStock: true,
+                theme: "amber",
+                customImage: "",
+                description: "Sleek metallic-finish digital tally counter that fits comfortably on the finger.",
+                toc: ["Metallic Look", "Digital Tally", "Lightweight"]
+            },
+            {
+                id: "tsb-7",
+                title: "تسبیح — عود خوشبودار دانے (Fragrant Oud Beads)",
+                urduTitle: "تسبیح — خوشبودار دانوں والی تسبیح",
+                author: "ادارہ العلم نوشہرہ کینٹ",
+                publisher: "ادارہ العلم نوشہرہ کینٹ",
+                category: "Tasbeeh Counter",
+                price: 790,
+                oldPrice: 980,
+                rating: 4.9,
+                binding: "Aromatic Beads",
+                pages: "99 Beads",
+                language: "Tasbeeh",
+                inStock: true,
+                theme: "emerald",
+                customImage: "",
+                description: "Aromatic beaded tasbeeh carrying a soft, pleasant scent during dhikr.",
+                toc: ["Pleasant Aroma", "99 Beads", "Gift Friendly"]
+            },
+            {
+                id: "tsb-8",
+                title: "تسبیح کاؤنٹر — 6 پیس رمضان / محفل پیک",
+                urduTitle: "تسبیح کاؤنٹر — 6 عدد پیک",
+                author: "ادارہ العلم نوشہرہ کینٹ",
+                publisher: "ادارہ العلم نوشہرہ کینٹ",
+                category: "Tasbeeh Counter",
+                price: 1750,
+                oldPrice: 2150,
+                rating: 5.0,
+                binding: "Set of 6 Digital Counters",
+                pages: "Bulk / Family Pack",
+                language: "6-Pack Counter",
+                inStock: true,
+                theme: "teal",
+                customImage: "",
+                description: "Six digital tasbeeh counters in one pack for gatherings, study circles, and gifting.",
+                toc: ["6 Digital Counters", "Great Value Pack", "Easy Reset"]
+            },
+            {
+                id: "tsb-9",
+                title: "تسبیح — تسبیح فاطمہ 100 دانے",
+                urduTitle: "تسبیح — 100 دانے تسبیح",
+                author: "ادارہ العلم نوشہرہ کینٹ",
+                publisher: "ادارہ العلم نوشہرہ کینٹ",
+                category: "Tasbeeh Counter",
+                price: 580,
+                oldPrice: 720,
+                rating: 4.9,
+                binding: "100 Beads Tasbeeh",
+                pages: "Smooth Beads",
+                language: "Tasbeeh",
+                inStock: true,
+                theme: "navy",
+                customImage: "",
+                description: "Hundred-bead tasbeeh convenient for counting sets of 100 invocations.",
+                toc: ["100 Beads", "Smooth Movement", "Durable Cord"]
+            },
+            {
+                id: "tsb-10",
+                title: "تسبیح کاؤنٹر + عطر کومبو (Counter + Attar Combo)",
+                urduTitle: "تسبیح کاؤنٹر اور عطر کومبو سیٹ",
+                author: "ادارہ العلم نوشہرہ کینٹ",
+                publisher: "ادارہ العلم نوشہرہ کینٹ",
+                category: "Tasbeeh Counter",
+                price: 1150,
+                oldPrice: 1400,
+                rating: 5.0,
+                binding: "Digital Counter + 6ml Attar",
+                pages: "2-Item Combo",
+                language: "Combo Set",
+                inStock: true,
+                theme: "emerald",
+                customImage: "",
+                description: "Practical combo pairing a digital tasbeeh counter with a 6ml roll-on attar.",
+                toc: ["1 Digital Tasbeeh Counter", "1 Roll-On Attar (6ml)", "Ready Gift Combo"]
+            }
+        ];
+
+        const SAMPLE_ORDERS = [
+            {
+                id: "ORD-1041",
+                customerName: "Tariq Mehmood",
+                phone: "0333-5748364",
+                city: "Gujranwala",
+                address: "Main Bazar, Near Clock Tower, Gujranwala",
+                paymentMethod: "Cash on Delivery (COD)",
+                items: [{ title: "القاموس الوحید — کالی جلد (Al-Qamoos Al-Waheed Black)", qty: 1, price: 2850 }],
+                total: 2850,
+                date: "28 Nov 2026"
+            },
+            {
+                id: "ORD-1042",
+                customerName: "Bilal Ahmad",
+                phone: "0321-4567890",
+                city: "Lahore",
+                address: "Model Town, Lahore",
+                paymentMethod: "JazzCash — 03335748364",
+                items: [{ title: "فینسی قرآن پاک — مخملی گولڈ ایڈیشن", qty: 1, price: 3450 }],
+                total: 3450,
+                date: "27 Nov 2026"
+            }
+        ];
+
+        // Application state stored in localStorage with safe fallbacks
+        const STORAGE_KEYS = {
+            BOOKS: "arshad_wali_kitab_ghar_daraz_catalog_v1",
+            BANNERS: "arshad_wali_kitab_ghar_daraz_banners_v1",
+            CART: "arshad_wali_kitab_ghar_daraz_cart_v1",
+            ORDERS: "arshad_wali_kitab_ghar_daraz_orders_v1"
+        };
+
+        const ADMIN_PIN = "7866";
+
+        let books = [];
+        let heroSlides = [];
+        let cart = [];
+        let orders = [];
+        let selectedCategory = "All Books";
+        let searchQuery = "";
+        let sortBy = "featured";
+        let currentHeroIndex = 0;
+        let heroTimer = null;
+        let isAdminAuthenticated = false;
+        let pendingUploadedCover = "";
+        let pendingProductImages = [];
+        let pendingBannerImage = "";
+        let shouldAnimateCatalog = false;
+
+        function getProductImages(book) {
+            if (!book) return [];
+            if (Array.isArray(book.images) && book.images.length > 0) {
+                return book.images.filter(Boolean);
+            }
+            return book.customImage ? [book.customImage] : [];
+        }
+
+        function loadState() {
+            try {
+                const savedBooks = JSON.parse(localStorage.getItem(STORAGE_KEYS.BOOKS));
+                books = Array.isArray(savedBooks) && savedBooks.length > 0 ? savedBooks : [...DEFAULT_BOOKS];
+            } catch {
+                books = [...DEFAULT_BOOKS];
+            }
+
+            try {
+                const savedBanners = JSON.parse(localStorage.getItem(STORAGE_KEYS.BANNERS));
+                heroSlides = Array.isArray(savedBanners) && savedBanners.length > 0 ? savedBanners : [...DEFAULT_HERO_SLIDES];
+            } catch {
+                heroSlides = [...DEFAULT_HERO_SLIDES];
+            }
+
+            try {
+                const savedCart = JSON.parse(localStorage.getItem(STORAGE_KEYS.CART));
+                cart = Array.isArray(savedCart) ? savedCart : [];
+            } catch {
+                cart = [];
+            }
+
+            try {
+                const savedOrders = JSON.parse(localStorage.getItem(STORAGE_KEYS.ORDERS));
+                orders = Array.isArray(savedOrders) && savedOrders.length > 0 ? savedOrders : [...SAMPLE_ORDERS];
+            } catch {
+                orders = [...SAMPLE_ORDERS];
+            }
+        }
+
+        function saveBooks() {
+            try {
+                localStorage.setItem(STORAGE_KEYS.BOOKS, JSON.stringify(books));
+            } catch (e) {
+                showToast("Storage limit reached. Try smaller photo.", "error");
+            }
+        }
+
+        function saveBanners() {
+            try {
+                localStorage.setItem(STORAGE_KEYS.BANNERS, JSON.stringify(heroSlides));
+            } catch (e) {
+                showToast("Storage limit reached for banner image.", "error");
+            }
+        }
+
+        function saveCart() {
+            try {
+                localStorage.setItem(STORAGE_KEYS.CART, JSON.stringify(cart));
+            } catch (e) {
+                console.error("Failed to save cart:", e);
+            }
+        }
+
+        function saveOrders() {
+            try {
+                localStorage.setItem(STORAGE_KEYS.ORDERS, JSON.stringify(orders));
+            } catch (e) {
+                console.error("Failed to save orders:", e);
+            }
+        }
+
+        function formatPKR(amount) {
+            return "Rs. " + Number(amount || 0).toLocaleString("en-PK");
+        }
+
+        function copyBankAccountNumber() {
+            const accNumber = "03335748364";
+            const tempInput = document.createElement("input");
+            tempInput.value = accNumber;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand("copy");
+            document.body.removeChild(tempInput);
+            showToast("JazzCash Number (03335748364) copied!");
+        }
+
+        function getThemeClasses(theme) {
+            switch (theme) {
+                case "navy":
+                    return {
+                        coverBg: "from-slate-900 via-blue-950 to-slate-900",
+                        accentText: "text-amber-300",
+                        borderColor: "border-amber-400/30",
+                        badgeBg: "bg-blue-50 text-blue-900 border-blue-200"
+                    };
+                case "maroon":
+                    return {
+                        coverBg: "from-rose-950 via-red-950 to-stone-950",
+                        accentText: "text-amber-300",
+                        borderColor: "border-amber-400/30",
+                        badgeBg: "bg-rose-50 text-rose-900 border-rose-200"
+                    };
+                case "teal":
+                    return {
+                        coverBg: "from-teal-950 via-cyan-950 to-slate-900",
+                        accentText: "text-amber-300",
+                        borderColor: "border-amber-300/30",
+                        badgeBg: "bg-teal-50 text-teal-900 border-teal-200"
+                    };
+                case "amber":
+                    return {
+                        coverBg: "from-amber-950 via-orange-950 to-stone-900",
+                        accentText: "text-amber-300",
+                        borderColor: "border-amber-400/35",
+                        badgeBg: "bg-amber-50 text-amber-950 border-amber-200"
+                    };
+                default:
+                    return {
+                        coverBg: "from-emerald-950 via-teal-950 to-slate-900",
+                        accentText: "text-amber-300",
+                        borderColor: "border-amber-400/30",
+                        badgeBg: "bg-emerald-50 text-emerald-900 border-emerald-200"
+                    };
+            }
+        }
+
+        // Hero Carousel Rendering (auto-slides through all banner slides)
+        function renderHeroCarousel() {
+            if (!Array.isArray(heroSlides) || heroSlides.length === 0) {
+                heroSlides = [...DEFAULT_HERO_SLIDES];
+            }
+            if (currentHeroIndex >= heroSlides.length) {
+                currentHeroIndex = 0;
+            }
+            const slide = heroSlides[currentHeroIndex] || heroSlides[0];
+            const theme = getThemeClasses(slide.theme);
+            const container = document.getElementById("heroCarouselContainer");
+
+            const visualCardHtml = slide.customImage
+                ? `<div class="w-full max-w-sm rounded-3xl overflow-hidden border-2 ${theme.borderColor} book-spine-shadow bg-black/30">
+                        <img src="${slide.customImage}" alt="${slide.title}" onerror="this.onerror=null;this.src='https://placehold.co/500x360/f85606/ffffff?text=Arshad+Wali+Kitab+Ghar';" class="w-full h-72 sm:h-80 object-cover">
+                   </div>`
+                : `<div class="w-full max-w-sm rounded-3xl bg-gradient-to-br ${theme.coverBg} border-2 ${theme.borderColor} p-7 book-spine-shadow relative overflow-hidden">
+                        <div class="flex items-center justify-between text-xs ${theme.accentText} font-semibold mb-6">
+                            <span>${slide.category}</span>
+                            <span>ارشد والی کتاب گھر</span>
+                        </div>
+                        <div class="py-6 text-center space-y-3 border-y border-white/15">
+                            <p class="font-urdu text-2xl text-amber-300 leading-relaxed">${slide.urdu || ""}</p>
+                            <h3 class="font-heading text-xl font-bold text-white">${slide.highlightBook || slide.title}</h3>
+                        </div>
+                        <div class="mt-6 flex items-center justify-between">
+                            <div>
+                                <span class="block text-[11px] text-orange-200/75 uppercase">Featured</span>
+                                <span class="font-heading text-2xl font-extrabold text-amber-300">${slide.priceTag || "Special"}</span>
+                            </div>
+                            <button onclick="selectCategoryAndScroll('${slide.category || "All Books"}')" class="px-4 py-2.5 rounded-xl bg-[#f85606] hover:bg-[#d94802] text-white font-bold text-xs transition">
+                                View Collection
+                            </button>
+                        </div>
+                   </div>`;
+
+            container.innerHTML = `
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center w-full tab-panel-animate">
+                    <div class="lg:col-span-7 space-y-4 text-center lg:text-left">
+                        <span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-white/15 border border-white/25 text-amber-200 text-xs font-bold">
+                            <i class="fa-solid fa-star-and-crescent"></i>
+                            ${slide.badge || "ارشد والی کتاب گھر"}
+                        </span>
+                        <h1 class="font-heading text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight tracking-tight">
+                            ${slide.title}
+                        </h1>
+                        ${slide.urdu ? `<p class="font-urdu text-lg sm:text-xl text-amber-200">${slide.urdu}</p>` : ""}
+                        <p class="text-sm sm:text-base text-orange-100/90 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                            ${slide.desc || "ارشد والی کتاب گھر سے معیاری کتب و لوازمات۔"}
+                        </p>
+                        <div class="pt-2 flex flex-wrap items-center justify-center lg:justify-start gap-3">
+                            <button onclick="selectCategoryAndScroll('${slide.category || "All Books"}')" class="px-6 py-3 rounded-lg bg-white hover:bg-orange-50 text-[#f85606] font-extrabold text-sm shadow-lg transition flex items-center gap-2">
+                                <span>${slide.ctaText || "Shop Now"}</span>
+                                <i class="fa-solid fa-arrow-right text-xs"></i>
+                            </button>
+                            <a href="https://wa.me/923335748364?text=Assalam-o-Alaikum%20Arshad%20Wali%20Kitab%20Ghar!%20Mujhe%20order%20karna%20hai." target="_blank" class="px-5 py-3 rounded-lg bg-black/25 hover:bg-black/35 text-white border border-white/30 font-semibold text-sm transition flex items-center gap-2">
+                                <i class="fa-brands fa-whatsapp text-amber-300 text-base"></i>
+                                <span>WhatsApp: +92 333 5748364</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-5 flex justify-center">
+                        ${visualCardHtml}
+                    </div>
+                </div>
+            `;
+
+            const dotsContainer = document.getElementById("heroDots");
+            dotsContainer.innerHTML = heroSlides.map((_, idx) => `
+                <button onclick="goToHeroSlide(${idx})" aria-label="Slide ${idx + 1}" class="h-2.5 rounded-full transition-all ${
+                    idx === currentHeroIndex ? "w-8 bg-white" : "w-2.5 bg-white/40 hover:bg-white/65"
+                }"></button>
+            `).join("");
+        }
+
+        function nextHeroSlide() {
+            currentHeroIndex = (currentHeroIndex + 1) % heroSlides.length;
+            renderHeroCarousel();
+            restartHeroTimer();
+        }
+
+        function prevHeroSlide() {
+            currentHeroIndex = (currentHeroIndex - 1 + heroSlides.length) % heroSlides.length;
+            renderHeroCarousel();
+            restartHeroTimer();
+        }
+
+        function goToHeroSlide(index) {
+            currentHeroIndex = index;
+            renderHeroCarousel();
+            restartHeroTimer();
+        }
+
+        function restartHeroTimer() {
+            clearInterval(heroTimer);
+            heroTimer = setInterval(() => {
+                if (heroSlides.length > 0) {
+                    currentHeroIndex = (currentHeroIndex + 1) % heroSlides.length;
+                    renderHeroCarousel();
+                }
+            }, 4500);
+        }
+
+        // Category Tabs & Filtering
+        function renderCategoryTabs() {
+            const tabsEl = document.getElementById("categoryTabs");
+            tabsEl.innerHTML = CATEGORIES.map(cat => {
+                const active = selectedCategory === cat;
+                const label = cat === "All Books" ? "All Items (تمام اشیاء)" : cat;
+                return `
+                    <button
+                        onclick="selectCategory('${cat.replace(/'/g, "\\'")}')"
+                        class="px-4 py-2 rounded-lg text-xs sm:text-sm font-bold whitespace-nowrap transition-all duration-200 ${
+                            active
+                                ? "bg-[#f85606] text-white shadow-sm scale-[1.02]"
+                                : "bg-white hover:bg-orange-50 text-slate-700 border border-stone-200"
+                        }"
+                    >
+                        ${label}
+                    </button>
+                `;
+            }).join("");
+
+            const headerSelect = document.getElementById("headerCategorySelect");
+            if (headerSelect) {
+                headerSelect.value = selectedCategory;
+            }
+        }
+
+        function selectCategory(category) {
+            selectedCategory = category;
+            shouldAnimateCatalog = true;
+            renderCategoryTabs();
+            renderBooks();
+        }
+
+        function selectCategoryAndScroll(category) {
+            selectCategory(category);
+            document.getElementById("catalogSection").scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+
+        function handleSearch(value) {
+            searchQuery = value.trim().toLowerCase();
+            shouldAnimateCatalog = true;
+            const dInput = document.getElementById("desktopSearchInput");
+            const mInput = document.getElementById("mobileSearchInput");
+            if (dInput && dInput.value !== value) dInput.value = value;
+            if (mInput && mInput.value !== value) mInput.value = value;
+
+            document.getElementById("clearSearchDesktop").classList.toggle("hidden", !value);
+            document.getElementById("clearSearchMobile").classList.toggle("hidden", !value);
+            renderBooks();
+        }
+
+        function clearSearch() {
+            handleSearch("");
+        }
+
+        function handleSort(value) {
+            sortBy = value;
+            shouldAnimateCatalog = true;
+            renderBooks();
+        }
+
+        function resetFilters() {
+            selectedCategory = "All Books";
+            searchQuery = "";
+            sortBy = "featured";
+            shouldAnimateCatalog = true;
+            document.getElementById("sortSelect").value = "featured";
+            const dInput = document.getElementById("desktopSearchInput");
+            const mInput = document.getElementById("mobileSearchInput");
+            if (dInput) dInput.value = "";
+            if (mInput) mInput.value = "";
+            document.getElementById("clearSearchDesktop").classList.add("hidden");
+            document.getElementById("clearSearchMobile").classList.add("hidden");
+            renderCategoryTabs();
+            renderBooks();
+        }
+
+        function getFilteredBooks() {
+            let list = books.filter(book => {
+                const matchesCategory = selectedCategory === "All Books" || book.category === selectedCategory;
+                const matchesQuery =
+                    !searchQuery ||
+                    (book.title || "").toLowerCase().includes(searchQuery) ||
+                    (book.urduTitle || "").toLowerCase().includes(searchQuery) ||
+                    (book.author || "").toLowerCase().includes(searchQuery) ||
+                    (book.category || "").toLowerCase().includes(searchQuery) ||
+                    (book.description || "").toLowerCase().includes(searchQuery);
+                return matchesCategory && matchesQuery;
+            });
+
+            if (sortBy === "price-asc") {
+                list.sort((a, b) => a.price - b.price);
+            } else if (sortBy === "price-desc") {
+                list.sort((a, b) => b.price - a.price);
+            } else if (sortBy === "title-asc") {
+                list.sort((a, b) => a.title.localeCompare(b.title));
+            }
+
+            return list;
+        }
+
+        function renderBooks() {
+            const filtered = getFilteredBooks();
+            const grid = document.getElementById("booksGrid");
+            const emptyState = document.getElementById("emptyState");
+            const heading = document.getElementById("catalogHeading");
+            const countText = document.getElementById("resultsCountText");
+            const filterBar = document.getElementById("activeFilterBar");
+            const filterLabel = document.getElementById("activeFilterLabel");
+
+            heading.textContent = selectedCategory === "All Books" ? "All Store Items" : selectedCategory;
+            countText.textContent = `Showing ${filtered.length} ${filtered.length === 1 ? "item" : "items"} in ادارہ العلم نوشہرہ کینٹ`;
+
+            const hasFilter = selectedCategory !== "All Books" || Boolean(searchQuery);
+            filterBar.classList.toggle("hidden", !hasFilter);
+            if (hasFilter) {
+                const parts = [];
+                if (selectedCategory !== "All Books") parts.push(`Category: <strong>${selectedCategory}</strong>`);
+                if (searchQuery) parts.push(`Search: <strong>"${searchQuery}"</strong>`);
+                filterLabel.innerHTML = parts.join(" • ");
+            }
+
+            if (shouldAnimateCatalog) {
+                grid.classList.remove("tab-panel-animate");
+                void grid.offsetWidth;
+                grid.classList.add("tab-panel-animate");
+                shouldAnimateCatalog = false;
+            }
+
+            if (filtered.length === 0) {
+                grid.innerHTML = "";
+                emptyState.classList.remove("hidden");
+                return;
+            }
+
+            emptyState.classList.add("hidden");
+
+            grid.innerHTML = filtered.map(book => {
+                const theme = getThemeClasses(book.theme);
+                const discountPct = book.oldPrice && book.oldPrice > book.price
+                    ? Math.round(((book.oldPrice - book.price) / book.oldPrice) * 100)
+                    : 0;
+
+                const coverVisual = book.customImage
+                    ? `<img src="${book.customImage}" alt="${book.title}" onerror="this.onerror=null;this.src='https://placehold.co/400x520/f85606/ffffff?text=Arshad+Wali+Kitab+Ghar';" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">`
+                    : `<div class="w-full h-full bg-gradient-to-br ${theme.coverBg} p-3.5 flex flex-col justify-between text-white relative">
+                            <div class="flex items-center justify-between text-[10px] ${theme.accentText} font-semibold tracking-wider uppercase">
+                                <span class="truncate max-w-[70%]">${book.category}</span>
+                                <span>★ ${book.rating || "4.9"}</span>
+                            </div>
+                            <div class="my-auto py-2.5 px-2 border-y ${theme.borderColor} text-center space-y-1">
+                                <p class="font-urdu text-amber-300 text-sm leading-relaxed line-clamp-2">${book.urduTitle || ""}</p>
+                                <h4 class="font-heading font-extrabold text-xs sm:text-sm leading-snug line-clamp-2">${book.title}</h4>
+                            </div>
+                            <div class="flex items-center justify-between text-[10px] text-orange-100/80">
+                                <span class="truncate">${book.binding || "Hardcover"}</span>
+                            </div>
+                       </div>`;
+
+                const waMessage = encodeURIComponent(
+                    `Assalam-o-Alaikum Arshad Wali Kitab Ghar! Mujhe yeh item order karni hai:\n• ${book.title}\n• Price: ${formatPKR(book.price)}`
+                );
+
+                return `
+                    <article class="bg-white rounded-xl border border-stone-200 hover:border-[#f85606] hover:shadow-lg transition-all duration-300 overflow-hidden flex flex-col group">
+                        <div onclick="openQuickView('${book.id}')" class="relative h-48 sm:h-52 cursor-pointer overflow-hidden bg-stone-100">
+                            ${coverVisual}
+                            ${discountPct > 0 ? `<span class="absolute top-2 left-2 px-2 py-0.5 rounded bg-[#f85606] text-white text-[10px] font-extrabold shadow">-${discountPct}%</span>` : ""}
+                            <span class="absolute bottom-2 right-2 px-2 py-0.5 rounded bg-black/65 text-white text-[10px] font-semibold">
+                                Quick View
+                            </span>
+                        </div>
+
+                        <div class="p-3.5 flex-1 flex flex-col justify-between">
+                            <div>
+                                <div class="flex items-center justify-between gap-2 mb-1">
+                                    <span class="inline-block px-2 py-0.5 text-[10px] font-bold rounded border ${theme.badgeBg} truncate">${book.category}</span>
+                                    <span class="text-[11px] font-semibold text-amber-500">★ ${book.rating || "4.9"}</span>
+                                </div>
+                                <h3 onclick="openQuickView('${book.id}')" class="font-heading font-bold text-slate-900 text-xs sm:text-sm leading-snug line-clamp-2 hover:text-[#f85606] cursor-pointer transition">
+                                    ${book.title}
+                                </h3>
+                                <p class="text-[11px] text-slate-500 mt-0.5 truncate">${book.author}</p>
+                            </div>
+
+                            <div class="mt-3 pt-2.5 border-t border-stone-100">
+                                <div class="flex items-baseline gap-1.5 mb-2.5">
+                                    <span class="font-heading text-sm sm:text-base font-extrabold text-[#f85606]">${formatPKR(book.price)}</span>
+                                    ${book.oldPrice ? `<span class="text-[11px] text-slate-400 line-through">${formatPKR(book.oldPrice)}</span>` : ""}
+                                </div>
+                                <div class="flex items-center gap-1.5">
+                                    <button onclick="addToCart('${book.id}')" class="flex-1 py-2 px-2.5 rounded-lg bg-[#f85606] hover:bg-[#d94802] text-white font-bold text-xs transition flex items-center justify-center gap-1.5 shadow-xs">
+                                        <i class="fa-solid fa-cart-plus"></i>
+                                        <span>Add</span>
+                                    </button>
+                                    <a href="https://wa.me/923335748364?text=${waMessage}" target="_blank" title="Order on WhatsApp (+92 333 5748364)" class="py-2 px-2.5 rounded-lg bg-emerald-50 hover:bg-emerald-100 text-emerald-700 border border-emerald-200 transition flex items-center justify-center">
+                                        <i class="fa-brands fa-whatsapp text-sm"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                `;
+            }).join("");
+        }
+
+        // Quick View Modal
+        function openQuickView(bookId) {
+            const book = books.find(b => b.id === bookId);
+            if (!book) return;
+
+            const theme = getThemeClasses(book.theme);
+            const modal = document.getElementById("quickViewModal");
+            const content = document.getElementById("quickViewContent");
+
+            const galleryImages = getProductImages(book);
+            const mainImageSrc = galleryImages[0] || book.customImage || "";
+            const visualHtml = mainImageSrc
+                ? `<div class="space-y-2.5 w-full">
+                        <img id="quickViewMainImg" src="${mainImageSrc}" alt="${book.title}" onerror="this.onerror=null;this.src='https://placehold.co/400x520/f85606/ffffff?text=Arshad+Wali+Kitab+Ghar';" class="w-full h-72 sm:h-80 object-cover rounded-2xl shadow-lg">
+                        ${galleryImages.length > 1 ? `
+                            <div class="grid grid-cols-6 gap-1.5">
+                                ${galleryImages.map((imgUrl, idx) => `
+                                    <button type="button" onclick="selectQuickViewPhoto('${encodeURIComponent(imgUrl)}', this)" class="qv-thumb-btn h-11 rounded-lg overflow-hidden border-2 ${idx === 0 ? "border-[#f85606]" : "border-stone-200"} transition">
+                                        <img src="${imgUrl}" alt="Photo ${idx + 1}" class="w-full h-full object-cover">
+                                    </button>
+                                `).join("")}
+                            </div>
+                        ` : ""}
+                   </div>`
+                : `<div class="w-full h-80 sm:h-96 rounded-2xl bg-gradient-to-br ${theme.coverBg} p-6 flex flex-col justify-between text-white book-spine-shadow">
+                        <div class="flex items-center justify-between text-xs ${theme.accentText} font-semibold uppercase tracking-wider">
+                            <span>${book.category}</span>
+                            <span>ارشد والی کتاب گھر</span>
+                        </div>
+                        <div class="my-auto text-center space-y-2 py-4 border-y ${theme.borderColor}">
+                            <p class="font-urdu text-amber-300 text-xl">${book.urduTitle || ""}</p>
+                            <h3 class="font-heading text-2xl font-extrabold leading-snug">${book.title}</h3>
+                            <p class="text-sm text-orange-100/80">${book.author}</p>
+                        </div>
+                        <div class="text-xs text-orange-200/80 flex justify-between">
+                            <span>${book.binding || "Hardcover"}</span>
+                            <span>${book.pages || ""}</span>
+                        </div>
+                   </div>`;
+
+            const tocItems = (book.toc && book.toc.length > 0 ? book.toc : ["Overview & Key Features", "Quality & Packaging", "Nationwide Delivery"])
+                .map(item => `<li class="flex items-center gap-2 text-xs sm:text-sm text-slate-700"><i class="fa-solid fa-check text-[#f85606] text-xs"></i><span>${item}</span></li>`)
+                .join("");
+
+            const waMessage = encodeURIComponent(
+                `Assalam-o-Alaikum Arshad Wali Kitab Ghar! Mujhe yeh item order karni hai:\n• ${book.title}\n• Price: ${formatPKR(book.price)}`
+            );
+
+            content.innerHTML = `
+                <div class="grid grid-cols-1 md:grid-cols-12">
+                    <div class="md:col-span-5 p-6 bg-stone-50 flex items-center justify-center relative">
+                        <button onclick="closeQuickView()" aria-label="Close" class="md:hidden absolute top-3 right-3 w-8 h-8 rounded-full bg-white shadow flex items-center justify-center text-slate-700">
+                            <i class="fa-solid fa-xmark"></i>
+                        </button>
+                        <div class="w-full max-w-[260px]">
+                            ${visualHtml}
+                        </div>
+                    </div>
+
+                    <div class="md:col-span-7 p-6 sm:p-7 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-start justify-between gap-3">
+                                <span class="inline-block px-2.5 py-1 text-xs font-bold rounded-full border ${theme.badgeBg}">${book.category}</span>
+                                <button onclick="closeQuickView()" aria-label="Close modal" class="hidden md:flex w-8 h-8 rounded-lg hover:bg-stone-100 items-center justify-center text-slate-500">
+                                    <i class="fa-solid fa-xmark text-lg"></i>
+                                </button>
+                            </div>
+
+                            <h2 class="font-heading text-xl sm:text-2xl font-extrabold text-slate-900 mt-3">${book.title}</h2>
+                            ${book.urduTitle ? `<p class="font-urdu text-base text-[#f85606] mt-0.5">${book.urduTitle}</p>` : ""}
+                            <p class="text-sm text-slate-600 mt-1">By <strong class="text-slate-800">${book.author}</strong> • ${book.publisher || "ارشد والی کتاب گھر"}</p>
+
+                            <div class="flex items-baseline gap-3 mt-4">
+                                <span class="font-heading text-2xl font-extrabold text-[#f85606]">${formatPKR(book.price)}</span>
+                                ${book.oldPrice ? `<span class="text-sm text-slate-400 line-through">${formatPKR(book.oldPrice)}</span>` : ""}
+                                <span class="text-xs font-semibold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-full">In Stock</span>
+                            </div>
+
+                            <p class="text-sm text-slate-600 leading-relaxed mt-4">${book.description || ""}</p>
+
+                            <div class="grid grid-cols-3 gap-2 mt-4 p-3 rounded-xl bg-stone-50 border border-stone-200 text-xs">
+                                <div>
+                                    <span class="text-slate-400 block">Format</span>
+                                    <strong class="text-slate-800">${book.binding || "Standard"}</strong>
+                                </div>
+                                <div>
+                                    <span class="text-slate-400 block">Details</span>
+                                    <strong class="text-slate-800">${book.pages || "—"}</strong>
+                                </div>
+                                <div>
+                                    <span class="text-slate-400 block">Type</span>
+                                    <strong class="text-slate-800">${book.language || "Store Item"}</strong>
+                                </div>
+                            </div>
+
+                            <div class="mt-4">
+                                <h4 class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">Highlights</h4>
+                                <ul class="space-y-1.5">${tocItems}</ul>
+                            </div>
+                        </div>
+
+                        <div class="mt-6 pt-4 border-t border-stone-200 flex flex-col sm:flex-row gap-2.5">
+                            <button onclick="addToCart('${book.id}'); closeQuickView();" class="flex-1 py-3 px-4 rounded-lg bg-[#f85606] hover:bg-[#d94802] text-white font-bold text-sm shadow transition flex items-center justify-center gap-2">
+                                <i class="fa-solid fa-cart-plus"></i>
+                                <span>Add to Cart</span>
+                            </button>
+                            <a href="https://wa.me/923335748364?text=${waMessage}" target="_blank" class="py-3 px-4 rounded-lg bg-emerald-700 hover:bg-emerald-800 text-white font-bold text-sm transition flex items-center justify-center gap-2">
+                                <i class="fa-brands fa-whatsapp text-base"></i>
+                                <span>WhatsApp Order</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            `;
+
+            modal.classList.remove("hidden");
+            modal.classList.add("flex");
+        }
+
+        function closeQuickView() {
+            const modal = document.getElementById("quickViewModal");
+            modal.classList.add("hidden");
+            modal.classList.remove("flex");
+        }
+
+        function selectQuickViewPhoto(encodedUrl, btnEl) {
+            const mainImg = document.getElementById("quickViewMainImg");
+            if (mainImg) {
+                mainImg.src = decodeURIComponent(encodedUrl);
+            }
+            document.querySelectorAll(".qv-thumb-btn").forEach(el => {
+                el.classList.remove("border-[#f85606]");
+                el.classList.add("border-stone-200");
+            });
+            if (btnEl) {
+                btnEl.classList.remove("border-stone-200");
+                btnEl.classList.add("border-[#f85606]");
+            }
+        }
+
+        // Shopping Cart & Order Logic
+        function addToCart(bookId) {
+            const book = books.find(b => b.id === bookId);
+            if (!book) return;
+
+            const existing = cart.find(item => item.id === bookId);
+            if (existing) {
+                existing.qty += 1;
+            } else {
+                cart.push({
+                    id: book.id,
+                    title: book.title,
+                    author: book.author,
+                    price: book.price,
+                    theme: book.theme || "emerald",
+                    customImage: book.customImage || "",
+                    qty: 1
+                });
+            }
+
+            saveCart();
+            renderCart();
+            showToast(`"${book.title}" added to cart`);
+        }
+
+        function updateCartQty(bookId, delta) {
+            const idx = cart.findIndex(item => item.id === bookId);
+            if (idx === -1) return;
+
+            cart[idx].qty += delta;
+            if (cart[idx].qty <= 0) {
+                cart.splice(idx, 1);
+            }
+
+            saveCart();
+            renderCart();
+        }
+
+        function removeFromCart(bookId) {
+            cart = cart.filter(item => item.id !== bookId);
+            saveCart();
+            renderCart();
+        }
+
+        function toggleCartDrawer(open) {
+            const drawer = document.getElementById("cartDrawer");
+            const backdrop = document.getElementById("cartBackdrop");
+            if (open) {
+                backdrop.classList.remove("hidden");
+                drawer.classList.remove("translate-x-full");
+            } else {
+                drawer.classList.add("translate-x-full");
+                backdrop.classList.add("hidden");
+            }
+        }
+
+        function renderCart() {
+            const totalQty = cart.reduce((sum, item) => sum + item.qty, 0);
+            const subtotal = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+            const freeShippingThreshold = 3000;
+            const shipping = subtotal === 0 || subtotal >= freeShippingThreshold ? 0 : 250;
+
+            document.getElementById("cartBadge").textContent = totalQty;
+            document.getElementById("drawerCartCount").textContent = totalQty;
+
+            const progressPct = Math.min(100, Math.round((subtotal / freeShippingThreshold) * 100));
+            document.getElementById("freeShippingBar").style.width = `${progressPct}%`;
+            const freeText = document.getElementById("freeShippingText");
+            if (subtotal >= freeShippingThreshold) {
+                freeText.innerHTML = `<i class="fa-solid fa-circle-check text-[#f85606] mr-1"></i> You unlocked <strong>FREE Nationwide Delivery</strong>!`;
+            } else {
+                const remaining = Math.max(0, freeShippingThreshold - subtotal);
+                freeText.innerHTML = `Add <span class="font-bold text-[#f85606]">${formatPKR(remaining)}</span> more for <strong>FREE Nationwide Delivery</strong>`;
+            }
+
+            const container = document.getElementById("cartItemsContainer");
+            const checkoutSection = document.getElementById("cartCheckoutSection");
+
+            if (cart.length === 0) {
+                checkoutSection.classList.add("hidden");
+                container.innerHTML = `
+                    <div class="text-center py-14 px-4">
+                        <div class="w-16 h-16 rounded-full bg-orange-50 text-[#f85606] flex items-center justify-center mx-auto mb-3 text-2xl">
+                            <i class="fa-solid fa-bag-shopping"></i>
+                        </div>
+                        <h4 class="font-heading font-bold text-slate-900 mb-1">Your cart is empty</h4>
+                        <p class="text-xs text-slate-500 mb-5">Browse القاموس الوحید، قرآن پاک، جائے نماز، عطر، اور تسبیح کاؤنٹر to add items.</p>
+                        <button onclick="toggleCartDrawer(false)" class="px-5 py-2.5 rounded-lg bg-[#f85606] text-white text-xs font-bold hover:bg-[#d94802] transition">
+                            Browse Store Items
+                        </button>
+                    </div>
+                `;
+                return;
+            }
+
+            checkoutSection.classList.remove("hidden");
+            container.innerHTML = cart.map(item => {
+                const theme = getThemeClasses(item.theme);
+                const thumb = item.customImage
+                    ? `<img src="${item.customImage}" alt="${item.title}" onerror="this.onerror=null;this.src='https://placehold.co/120x160/f85606/ffffff?text=Item';" class="w-14 h-20 object-cover rounded-lg shrink-0">`
+                    : `<div class="w-14 h-20 rounded-lg bg-gradient-to-br ${theme.coverBg} text-amber-300 flex items-center justify-center text-center p-1 text-[10px] font-bold shrink-0">
+                            ${item.title.slice(0, 14)}
+                       </div>`;
+
+                return `
+                    <div class="flex gap-3 p-3 rounded-xl bg-white border border-stone-200 shadow-2xs">
+                        ${thumb}
+                        <div class="flex-1 min-w-0">
+                            <div class="flex items-start justify-between gap-2">
+                                <h5 class="font-heading font-bold text-xs sm:text-sm text-slate-900 line-clamp-2">${item.title}</h5>
+                                <button onclick="removeFromCart('${item.id}')" aria-label="Remove item" class="text-slate-400 hover:text-red-600 text-xs p-0.5">
+                                    <i class="fa-solid fa-trash-can"></i>
+                                </button>
+                            </div>
+                            <p class="text-[11px] text-slate-500 truncate">${item.author}</p>
+                            <div class="flex items-center justify-between mt-2.5">
+                                <div class="inline-flex items-center border border-stone-300 rounded-lg bg-stone-50">
+                                    <button onclick="updateCartQty('${item.id}', -1)" class="w-7 h-7 flex items-center justify-center text-slate-700 hover:bg-stone-200 rounded-l-lg text-xs font-bold">-</button>
+                                    <span class="px-2.5 text-xs font-bold text-slate-900">${item.qty}</span>
+                                    <button onclick="updateCartQty('${item.id}', 1)" class="w-7 h-7 flex items-center justify-center text-slate-700 hover:bg-stone-200 rounded-r-lg text-xs font-bold">+</button>
+                                </div>
+                                <span class="font-heading font-extrabold text-xs sm:text-sm text-[#f85606]">${formatPKR(item.price * item.qty)}</span>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }).join("");
+
+            document.getElementById("cartSubtotal").textContent = formatPKR(subtotal);
+            document.getElementById("cartShipping").textContent = shipping === 0 ? "FREE" : formatPKR(shipping);
+            document.getElementById("cartGrandTotal").textContent = formatPKR(subtotal + shipping);
+        }
+
+        function placeCODOrder(event) {
+            event.preventDefault();
+            if (cart.length === 0) return;
+
+            const customerName = document.getElementById("custName").value.trim();
+            const phone = document.getElementById("custPhone").value.trim();
+            const city = document.getElementById("custCity").value.trim();
+            const address = document.getElementById("custAddress").value.trim();
+            const paymentMethod = document.getElementById("paymentMethodSelect").value;
+
+            const subtotal = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+            const shipping = subtotal >= 3000 ? 0 : 250;
+            const total = subtotal + shipping;
+
+            const newOrder = {
+                id: "ORD-" + Math.floor(1050 + Math.random() * 8900),
+                customerName,
+                phone,
+                city,
+                address,
+                paymentMethod,
+                items: cart.map(c => ({ title: c.title, qty: c.qty, price: c.price })),
+                total,
+                date: new Date().toLocaleDateString("en-GB", { day: "2-digit", month: "short", year: "numeric" })
+            };
+
+            orders.unshift(newOrder);
+            saveOrders();
+
+            cart = [];
+            saveCart();
+            renderCart();
+            renderAdminOrders();
+            updateAdminCounts();
+
+            document.getElementById("codOrderForm").reset();
+            toggleCartDrawer(false);
+            showToast(`Order ${newOrder.id} confirmed for ${customerName}!`);
+        }
+
+        function orderCartViaWhatsApp() {
+            if (cart.length === 0) return;
+            const subtotal = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+            const shipping = subtotal >= 3000 ? 0 : 250;
+            const lines = cart.map(item => `• ${item.title} (x${item.qty}) — ${formatPKR(item.price * item.qty)}`);
+            const msg = [
+                "Assalam-o-Alaikum Arshad Wali Kitab Ghar! Mujhe yeh order place karna hai:",
+                ...lines,
+                `Subtotal: ${formatPKR(subtotal)}`,
+                `Delivery: ${shipping === 0 ? "FREE" : formatPKR(shipping)}`,
+                `Grand Total: ${formatPKR(subtotal + shipping)}`,
+                "JazzCash: 03335748364"
+            ].join("\n");
+
+            window.open(`https://wa.me/923335748364?text=${encodeURIComponent(msg)}`, "_blank");
+        }
+
+        // Seller Center / Admin Modal Logic
+        function openAdminModal() {
+            const modal = document.getElementById("adminModal");
+            modal.classList.remove("hidden");
+            modal.classList.add("flex");
+            updateAdminCounts();
+
+            if (isAdminAuthenticated) {
+                document.getElementById("adminLoginScreen").classList.add("hidden");
+                document.getElementById("adminDashboard").classList.remove("hidden");
+                renderAdminBooksTable();
+                renderAdminBannersList();
+                renderAdminOrders();
+            } else {
+                document.getElementById("adminPinInput").value = "";
+                document.getElementById("adminPinError").classList.add("hidden");
+                document.getElementById("adminLoginScreen").classList.remove("hidden");
+                document.getElementById("adminDashboard").classList.add("hidden");
+            }
+        }
+
+        function closeAdminModal() {
+            const modal = document.getElementById("adminModal");
+            modal.classList.add("hidden");
+            modal.classList.remove("flex");
+        }
+
+        function verifyAdminPin(event) {
+            event.preventDefault();
+            const pin = document.getElementById("adminPinInput").value.trim();
+            const errEl = document.getElementById("adminPinError");
+            if (pin === ADMIN_PIN) {
+                errEl.classList.add("hidden");
+                isAdminAuthenticated = true;
+                document.getElementById("adminLoginScreen").classList.add("hidden");
+                document.getElementById("adminDashboard").classList.remove("hidden");
+                updateAdminCounts();
+                renderAdminBooksTable();
+                renderAdminBannersList();
+                renderAdminOrders();
+                showToast("Admin Panel unlocked");
+            } else {
+                errEl.classList.remove("hidden");
+            }
+        }
+
+        function switchAdminTab(tab) {
+            const addForm = document.getElementById("addBookForm");
+            const managePanel = document.getElementById("manageBooksPanel");
+            const bannersPanel = document.getElementById("bannersPanel");
+            const ordersPanel = document.getElementById("ordersPanel");
+
+            const btnAdd = document.getElementById("adminTabAddBook");
+            const btnManage = document.getElementById("adminTabManageBooks");
+            const btnBanners = document.getElementById("adminTabBanners");
+            const btnOrders = document.getElementById("adminTabOrders");
+
+            addForm.classList.toggle("hidden", tab !== "addBook");
+            managePanel.classList.toggle("hidden", tab !== "manageBooks");
+            bannersPanel.classList.toggle("hidden", tab !== "banners");
+            ordersPanel.classList.toggle("hidden", tab !== "orders");
+
+            const activeCls = "px-4 py-2 rounded-lg bg-[#f85606] text-white text-xs font-bold transition";
+            const inactiveCls = "px-4 py-2 rounded-lg bg-stone-100 hover:bg-stone-200 text-slate-700 text-xs font-bold transition";
+
+            btnAdd.className = tab === "addBook" ? activeCls : inactiveCls;
+            btnManage.className = tab === "manageBooks" ? activeCls : inactiveCls;
+            btnBanners.className = tab === "banners" ? activeCls : inactiveCls;
+            btnOrders.className = tab === "orders" ? activeCls : inactiveCls;
+
+            if (tab === "manageBooks") renderAdminBooksTable();
+            if (tab === "banners") renderAdminBannersList();
+            if (tab === "orders") renderAdminOrders();
+        }
+
+        function handleCoverFileUpload(event) {
+            const files = Array.from((event.target.files) || []);
+            if (files.length === 0) return;
+
+            const remainingSlots = Math.max(0, 10 - pendingProductImages.length);
+            if (remainingSlots === 0) {
+                showToast("Maximum 10 photos allowed per product.", "error");
+                return;
+            }
+
+            const selectedFiles = files.slice(0, remainingSlots);
+            if (files.length > remainingSlots) {
+                showToast(`Added first ${remainingSlots} photo(s) (up to 10 allowed).`);
+            }
+
+            selectedFiles.forEach(file => {
+                if (file.size > 1.8 * 1024 * 1024) {
+                    showToast(`"${file.name}" exceeds 1.8 MB limit.`, "error");
+                    return;
+                }
+
+                const reader = new FileReader();
+                reader.onload = function (e) {
+                    pendingProductImages.push(e.target.result);
+                    pendingUploadedCover = pendingProductImages[0] || "";
+                    renderProductGalleryPreview();
+                };
+                reader.readAsDataURL(file);
+            });
+
+            event.target.value = "";
+        }
+
+        function removePendingProductImage(index) {
+            pendingProductImages.splice(index, 1);
+            pendingUploadedCover = pendingProductImages[0] || "";
+            renderProductGalleryPreview();
+        }
+
+        function renderProductGalleryPreview() {
+            const grid = document.getElementById("productGalleryPreviewGrid");
+            const label = document.getElementById("uploadedFileName");
+            const clearBtn = document.getElementById("clearUploadedCoverBtn");
+
+            if (label) {
+                label.textContent = `${pendingProductImages.length} photo(s) selected (6+ supported)`;
+            }
+            if (clearBtn) {
+                clearBtn.classList.toggle("hidden", pendingProductImages.length === 0);
+            }
+            if (!grid) return;
+
+            if (pendingProductImages.length === 0) {
+                grid.innerHTML = "";
+                return;
+            }
+
+            grid.innerHTML = pendingProductImages.map((imgSrc, idx) => `
+                <div class="relative h-20 rounded-lg overflow-hidden border border-stone-300 bg-stone-100 group">
+                    <img src="${imgSrc}" alt="Product Image ${idx + 1}" class="w-full h-full object-cover">
+                    <span class="absolute bottom-1 left-1 px-1.5 py-0.5 rounded bg-black/70 text-white text-[10px] font-bold">#${idx + 1}</span>
+                    <button type="button" onclick="removePendingProductImage(${idx})" aria-label="Remove photo ${idx + 1}" class="absolute top-1 right-1 w-5 h-5 rounded-full bg-red-600 text-white text-[10px] flex items-center justify-center shadow">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                </div>
+            `).join("");
+        }
+
+        function clearUploadedCover() {
+            pendingProductImages = [];
+            pendingUploadedCover = "";
+            const fileInput = document.getElementById("bookCoverFileInput");
+            if (fileInput) fileInput.value = "";
+            renderProductGalleryPreview();
+        }
+
+        function editBookFromAdmin(bookId) {
+            const book = books.find(b => b.id === bookId);
+            if (!book) return;
+
+            document.getElementById("editingBookId").value = book.id;
+            document.getElementById("productFormHeading").textContent = "Edit Product";
+            document.getElementById("addBookTabLabel").textContent = "Edit Product";
+            document.getElementById("saveBookSubmitBtn").innerHTML = `<i class="fa-solid fa-floppy-disk"></i><span>Save Changes</span>`;
+            document.getElementById("cancelEditBookBtn").classList.remove("hidden");
+
+            document.getElementById("bookTitleInput").value = book.title || "";
+            document.getElementById("bookUrduTitleInput").value = book.urduTitle || "";
+            document.getElementById("bookAuthorInput").value = book.author || "";
+            document.getElementById("bookCategoryInput").value = book.category || "Islamic Books";
+            document.getElementById("bookPriceInput").value = book.price || "";
+            document.getElementById("bookOldPriceInput").value = book.oldPrice || "";
+            document.getElementById("bookBindingInput").value = book.binding || "Hardcover / Gift Box";
+            document.getElementById("bookPagesInput").value = book.pages || "Standard Size";
+            document.getElementById("bookThemeInput").value = book.theme || "emerald";
+            document.getElementById("bookDescInput").value = book.description || "";
+
+            pendingProductImages = getProductImages(book);
+            pendingUploadedCover = pendingProductImages[0] || "";
+            renderProductGalleryPreview();
+
+            switchAdminTab("addBook");
+        }
+
+        function cancelEditBook() {
+            document.getElementById("editingBookId").value = "";
+            document.getElementById("productFormHeading").textContent = "Add New Product";
+            document.getElementById("addBookTabLabel").textContent = "Add Product";
+            document.getElementById("saveBookSubmitBtn").innerHTML = `<i class="fa-solid fa-floppy-disk"></i><span>Save Product</span>`;
+            document.getElementById("cancelEditBookBtn").classList.add("hidden");
+            document.getElementById("addBookForm").reset();
+            clearUploadedCover();
+        }
+
+        function saveBookFromAdmin(event) {
+            event.preventDefault();
+
+            const editingId = document.getElementById("editingBookId").value.trim();
+            const title = document.getElementById("bookTitleInput").value.trim();
+            const urduTitle = document.getElementById("bookUrduTitleInput").value.trim();
+            const author = document.getElementById("bookAuthorInput").value.trim();
+            const category = document.getElementById("bookCategoryInput").value;
+            const price = Number(document.getElementById("bookPriceInput").value);
+            const oldPriceRaw = Number(document.getElementById("bookOldPriceInput").value);
+            const binding = document.getElementById("bookBindingInput").value.trim() || "Hardcover";
+            const pages = document.getElementById("bookPagesInput").value.trim() || "Standard Size";
+            const theme = document.getElementById("bookThemeInput").value;
+            const description = document.getElementById("bookDescInput").value.trim() || "Available at ارشد والی کتاب گھر.";
+
+            if (!title || !author || !price || price <= 0) {
+                showToast("Please enter valid item title, author/brand, and price.", "error");
+                return;
+            }
+
+            if (editingId) {
+                const idx = books.findIndex(b => b.id === editingId);
+                if (idx !== -1) {
+                    const finalImages = [...pendingProductImages];
+                    books[idx] = {
+                        ...books[idx],
+                        title,
+                        urduTitle,
+                        author,
+                        category,
+                        price,
+                        oldPrice: oldPriceRaw > price ? oldPriceRaw : books[idx].oldPrice,
+                        binding,
+                        pages,
+                        theme,
+                        images: finalImages,
+                        customImage: finalImages[0] || "",
+                        description
+                    };
+                    saveBooks();
+                    shouldAnimateCatalog = true;
+                    renderBooks();
+                    renderAdminBooksTable();
+                    updateAdminCounts();
+                    cancelEditBook();
+                    showToast(`"${title}" (${finalImages.length} photo(s)) updated and saved!`);
+                    return;
+                }
+            }
+
+            const finalImages = [...pendingProductImages];
+            const newBook = {
+                id: "custom-" + Date.now(),
+                title,
+                urduTitle,
+                author,
+                publisher: "ارشد والی کتاب گھر",
+                category,
+                price,
+                oldPrice: oldPriceRaw > price ? oldPriceRaw : Math.round(price * 1.18),
+                rating: 5.0,
+                binding,
+                pages,
+                language: "Urdu / Arabic",
+                inStock: true,
+                theme,
+                images: finalImages,
+                customImage: finalImages[0] || "",
+                description,
+                toc: ["Overview & Key Features", "Quality & Packaging", "Nationwide Delivery"]
+            };
+
+            books.unshift(newBook);
+            saveBooks();
+            shouldAnimateCatalog = true;
+            renderBooks();
+            renderAdminBooksTable();
+            updateAdminCounts();
+
+            cancelEditBook();
+            showToast(`"${title}" (${finalImages.length} photo(s)) saved to ارشد والی کتاب گھر!`);
+        }
+
+        function deleteBookFromAdmin(bookId) {
+            books = books.filter(b => b.id !== bookId);
+            saveBooks();
+            shouldAnimateCatalog = true;
+            renderBooks();
+            renderAdminBooksTable();
+            updateAdminCounts();
+            showToast("Product deleted from catalog");
+        }
+
+        // Sliding Banner Management in Admin
+        function handleBannerFileUpload(event) {
+            const file = event.target.files && event.target.files[0];
+            if (!file) return;
+
+            if (file.size > 1.8 * 1024 * 1024) {
+                showToast("Please choose a banner image smaller than 1.8 MB.", "error");
+                return;
+            }
+
+            const reader = new FileReader();
+            reader.onload = function (e) {
+                pendingBannerImage = e.target.result;
+                document.getElementById("bannerFileName").textContent = file.name;
+                document.getElementById("clearBannerImageBtn").classList.remove("hidden");
+            };
+            reader.readAsDataURL(file);
+        }
+
+        function clearBannerImage() {
+            pendingBannerImage = "";
+            const fileInput = document.getElementById("bannerImageFileInput");
+            if (fileInput) fileInput.value = "";
+            document.getElementById("bannerFileName").textContent = "No banner image chosen";
+            document.getElementById("clearBannerImageBtn").classList.add("hidden");
+        }
+
+        function saveBannerFromAdmin(event) {
+            event.preventDefault();
+
+            const editingId = document.getElementById("editingBannerId").value.trim();
+            const title = document.getElementById("bannerTitleInput").value.trim();
+            const urdu = document.getElementById("bannerUrduInput").value.trim();
+            const category = document.getElementById("bannerCategoryInput").value;
+            const ctaText = document.getElementById("bannerCtaInput").value.trim() || "Shop Now";
+            const priceTag = document.getElementById("bannerPriceTagInput").value.trim() || "Special Offer";
+
+            if (!title) {
+                showToast("Please enter a banner heading.", "error");
+                return;
+            }
+
+            if (editingId) {
+                const idx = heroSlides.findIndex(s => s.id === editingId);
+                if (idx !== -1) {
+                    heroSlides[idx] = {
+                        ...heroSlides[idx],
+                        title,
+                        urdu,
+                        category,
+                        ctaText,
+                        priceTag,
+                        highlightBook: title,
+                        customImage: pendingBannerImage
+                    };
+                    saveBanners();
+                    renderHeroCarousel();
+                    renderAdminBannersList();
+                    updateAdminCounts();
+                    cancelEditBanner();
+                    showToast("Banner slide updated!");
+                    return;
+                }
+            }
+
+            const newSlide = {
+                id: "banner-" + Date.now(),
+                badge: "ارشد والی کتاب گھر • Featured Banner",
+                title,
+                urdu,
+                desc: "ارشد والی کتاب گھر سے نئی کلیکشن اور بہترین معیار کی اشیاء۔",
+                ctaText,
+                category,
+                highlightBook: title,
+                priceTag,
+                theme: "emerald",
+                customImage: pendingBannerImage || ""
+            };
+
+            heroSlides.push(newSlide);
+            currentHeroIndex = heroSlides.length - 1;
+            saveBanners();
+            renderHeroCarousel();
+            restartHeroTimer();
+            renderAdminBannersList();
+            updateAdminCounts();
+            cancelEditBanner();
+            showToast("Banner slide added to carousel!");
+        }
+
+        function editBannerFromAdmin(bannerId) {
+            const slide = heroSlides.find(s => s.id === bannerId);
+            if (!slide) return;
+
+            document.getElementById("editingBannerId").value = slide.id;
+            document.getElementById("bannerFormHeading").textContent = "Edit Sliding Banner";
+            document.getElementById("cancelEditBannerBtn").classList.remove("hidden");
+
+            document.getElementById("bannerTitleInput").value = slide.title || "";
+            document.getElementById("bannerUrduInput").value = slide.urdu || "";
+            document.getElementById("bannerCategoryInput").value = slide.category || "All Books";
+            document.getElementById("bannerCtaInput").value = slide.ctaText || "Shop Now";
+            document.getElementById("bannerPriceTagInput").value = slide.priceTag || "Special Offer";
+
+            pendingBannerImage = slide.customImage || "";
+            if (pendingBannerImage) {
+                document.getElementById("bannerFileName").textContent = "Existing banner image loaded";
+                document.getElementById("clearBannerImageBtn").classList.remove("hidden");
+            } else {
+                clearBannerImage();
+            }
+        }
+
+        function cancelEditBanner() {
+            document.getElementById("editingBannerId").value = "";
+            document.getElementById("bannerFormHeading").textContent = "Add Sliding Banner Image";
+            document.getElementById("cancelEditBannerBtn").classList.add("hidden");
+            document.getElementById("bannerSlideForm").reset();
+            clearBannerImage();
+        }
+
+        function deleteBannerFromAdmin(bannerId) {
+            if (heroSlides.length <= 1) {
+                showToast("At least one banner slide is required.", "error");
+                return;
+            }
+            heroSlides = heroSlides.filter(s => s.id !== bannerId);
+            currentHeroIndex = 0;
+            saveBanners();
+            renderHeroCarousel();
+            renderAdminBannersList();
+            updateAdminCounts();
+            showToast("Banner slide deleted");
+        }
+
+        function renderAdminBannersList() {
+            const container = document.getElementById("adminBannersList");
+            if (!container) return;
+
+            container.innerHTML = heroSlides.map((slide, idx) => `
+                <div class="p-3.5 rounded-xl border border-stone-200 bg-white flex flex-col sm:flex-row gap-3 items-start sm:items-center justify-between">
+                    <div class="flex items-center gap-3 min-w-0">
+                        ${slide.customImage
+                            ? `<img src="${slide.customImage}" alt="${slide.title}" class="w-20 h-14 object-cover rounded-lg border border-stone-200 shrink-0">`
+                            : `<div class="w-20 h-14 rounded-lg bg-[#f85606] text-white flex items-center justify-center text-xs font-bold shrink-0">Slide ${idx + 1}</div>`
+                        }
+                        <div class="min-w-0">
+                            <p class="font-bold text-xs sm:text-sm text-slate-900 truncate">${slide.title}</p>
+                            <p class="text-[11px] text-slate-500 truncate">${slide.category || "All Items"} • ${slide.customImage ? "Custom Image" : "Styled Slide"}</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-2 shrink-0">
+                        <button onclick="editBannerFromAdmin('${slide.id}')" class="px-2.5 py-1.5 rounded-lg bg-orange-50 hover:bg-orange-100 text-[#f85606] text-xs font-bold transition">
+                            Edit
+                        </button>
+                        <button onclick="deleteBannerFromAdmin('${slide.id}')" class="px-2.5 py-1.5 rounded-lg bg-red-50 hover:bg-red-100 text-red-700 text-xs font-bold transition">
+                            Delete
+                        </button>
+                    </div>
+                </div>
+            `).join("");
+        }
+
+        function resetDemoCatalog() {
+            books = [...DEFAULT_BOOKS];
+            heroSlides = [...DEFAULT_HERO_SLIDES];
+            currentHeroIndex = 0;
+            saveBooks();
+            saveBanners();
+            shouldAnimateCatalog = true;
+            renderHeroCarousel();
+            renderBooks();
+            renderAdminBooksTable();
+            renderAdminBannersList();
+            updateAdminCounts();
+            showToast("Store catalog and banners restored to defaults");
+        }
+
+        function updateAdminCounts() {
+            document.getElementById("adminBookCount").textContent = books.length;
+            const bannerCountEl = document.getElementById("adminBannerCount");
+            if (bannerCountEl) bannerCountEl.textContent = heroSlides.length;
+            document.getElementById("adminOrderCount").textContent = orders.length;
+        }
+
+        function renderAdminBooksTable() {
+            const tbody = document.getElementById("adminBooksTableBody");
+            tbody.innerHTML = books.map(book => `
+                <tr class="hover:bg-stone-50">
+                    <td class="py-3 px-4">
+                        <div class="flex items-center gap-2.5">
+                            ${book.customImage
+                                ? `<img src="${book.customImage}" alt="${book.title}" class="w-10 h-12 object-cover rounded border border-stone-200 shrink-0">`
+                                : `<div class="w-10 h-12 rounded bg-orange-50 text-[#f85606] flex items-center justify-center text-xs font-bold shrink-0"><i class="fa-solid fa-book"></i></div>`
+                            }
+                            <div>
+                                <div class="font-bold text-slate-900">${book.title}</div>
+                                <div class="text-xs text-slate-500">${book.author} • ${getProductImages(book).length} photo(s)</div>
+                            </div>
+                        </div>
+                    </td>
+                    <td class="py-3 px-4 text-xs font-semibold text-slate-700">${book.category}</td>
+                    <td class="py-3 px-4 font-bold text-[#f85606]">${formatPKR(book.price)}</td>
+                    <td class="py-3 px-4 text-right space-x-1.5 whitespace-nowrap">
+                        <button onclick="editBookFromAdmin('${book.id}')" class="px-2.5 py-1 rounded-lg bg-orange-50 hover:bg-orange-100 text-[#f85606] text-xs font-bold transition">
+                            Edit
+                        </button>
+                        <button onclick="deleteBookFromAdmin('${book.id}')" class="px-2.5 py-1 rounded-lg bg-red-50 hover:bg-red-100 text-red-700 text-xs font-semibold transition">
+                            Delete
+                        </button>
+                    </td>
+                </tr>
+            `).join("");
+        }
+
+        function renderAdminOrders() {
+            const container = document.getElementById("ordersPanel");
+            if (orders.length === 0) {
+                container.innerHTML = `<p class="text-sm text-slate-500 text-center py-8">No orders yet.</p>`;
+                return;
+            }
+
+            container.innerHTML = orders.map(ord => `
+                <div class="p-4 rounded-xl border border-stone-200 bg-stone-50 space-y-2">
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                        <div class="flex items-center gap-2">
+                            <span class="font-mono font-bold text-xs px-2.5 py-1 rounded-md bg-orange-100 text-[#f85606]">${ord.id}</span>
+                            <strong class="text-sm text-slate-900">${ord.customerName}</strong>
+                            <span class="text-xs text-slate-500">(${ord.phone})</span>
+                        </div>
+                        <span class="text-xs text-slate-500">${ord.date}</span>
+                    </div>
+                    <p class="text-xs text-slate-600"><i class="fa-solid fa-location-dot text-[#f85606] mr-1"></i>${ord.address}, <strong>${ord.city}</strong> • <span class="font-semibold text-slate-800">${ord.paymentMethod || "COD"}</span></p>
+                    <div class="text-xs text-slate-700 pt-1 border-t border-stone-200 flex flex-wrap items-center justify-between gap-2">
+                        <span>${(ord.items || []).map(i => `${i.title} ×${i.qty}`).join(", ")}</span>
+                        <strong class="font-heading text-sm text-[#f85606]">Total: ${formatPKR(ord.total)}</strong>
+                    </div>
+                </div>
+            `).join("");
+        }
+
+        // Toast Helper
+        let toastTimeout = null;
+        function showToast(message, type = "success") {
+            const toast = document.getElementById("toastNotification");
+            const msgEl = document.getElementById("toastMessage");
+            const iconEl = document.getElementById("toastIcon");
+
+            msgEl.textContent = message;
+            iconEl.className = type === "error"
+                ? "fa-solid fa-circle-exclamation text-rose-400 text-base"
+                : "fa-solid fa-circle-check text-amber-300 text-base";
+
+            toast.classList.remove("translate-y-16", "opacity-0", "pointer-events-none");
+            toast.classList.add("translate-y-0", "opacity-100");
+
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toast.classList.add("translate-y-16", "opacity-0", "pointer-events-none");
+                toast.classList.remove("translate-y-0", "opacity-100");
+            }, 3000);
+        }
+
+        // Interactive Click Ripple Effect across the page
+        document.addEventListener("pointerdown", function (e) {
+            if (typeof e.button === "number" && e.button !== 0) return;
+            const ripple = document.createElement("span");
+            ripple.className = "click-ripple-effect";
+            ripple.style.left = `${e.clientX}px`;
+            ripple.style.top = `${e.clientY}px`;
+            document.body.appendChild(ripple);
+
+            ripple.addEventListener("animationend", function () {
+                ripple.remove();
+            }, { once: true });
+        });
+
+        // Escape key closes open modals/drawers
+        document.addEventListener("keydown", function (e) {
+            if (e.key === "Escape") {
+                closeQuickView();
+                closeAdminModal();
+                toggleCartDrawer(false);
+            }
+        });
+
+        // Initialize Storefront
+        (function init() {
+            loadState();
+            renderHeroCarousel();
+            restartHeroTimer();
+            renderCategoryTabs();
+            renderBooks();
+            renderCart();
+            updateAdminCounts();
+        })();
+    </script>
+</body>
+</html>
